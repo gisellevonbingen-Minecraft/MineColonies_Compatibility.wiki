@@ -6,8 +6,6 @@ Harvests fruits near Hut.
 
 # Supports
 
-## Minecraft - 1.19.2
-
 |Mod Name|Fruits/Blocks|
 |-|-| 
 |Minecraft|Sweet Berries|
