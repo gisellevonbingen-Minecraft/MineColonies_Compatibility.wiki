@@ -7,7 +7,7 @@ Harvests fruits near Hut.
 # Supports
 
 |Mod Name|Fruits/Blocks|
-|-|-| 
+|-|-|
 |Minecraft|Sweet Berries|
 |Ars Nouveau|Sourceberry|
 |Blue Skies|Brewberry|
