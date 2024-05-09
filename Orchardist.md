@@ -6,18 +6,18 @@ Harvests fruits near Hut.
 
 # Supports
 
-|Mod Name|Fruits/Blocks|
-|-|-| 
-|Minecraft|Sweet Berries|
-|The Aether|Blue Berry|
-|Ars Nouveau|Sourceberry|
-|Blue Skies|Brewberries|
-|Cobblemon|Fruits|
-|Croptopia|Fruits|
-|Cyclic|Apple Sprouts|
-|Delightful|Salmonberries|
-|Oreberries Replanted|Oreberries|
-|Pam's HarvestCraft 2|Fruits<br>Log Fruits|
-|Regions Unexplored|Apple Oak Leaves<br>Salmonberry|
-|The Undergarden|Blisterberry<br>Underbean|
-|Vinery|Apple Leaves<br>Cherry Leaves<br>Grapes|
+|Number|Mod Name|Fruits/Blocks|
+|-:|-|-| 
+|1|Minecraft|Sweet Berries|
+|2|The Aether|Blue Berry|
+|3|Ars Nouveau|Sourceberry|
+|4|Blue Skies|Brewberries|
+|5|Cobblemon|Fruits|
+|6|Croptopia|Fruits|
+|7|Cyclic|Apple Sprouts|
+|8|Delightful|Salmonberries|
+|9|Oreberries Replanted|Oreberries|
+|10|Pam's HarvestCraft 2|Fruits<br>Log Fruits|
+|11|Regions Unexplored|Apple Oak Leaves<br>Salmonberry|
+|12|The Undergarden|Blisterberry<br>Underbean|
+|13|Vinery|Apple Leaves<br>Cherry Leaves<br>Grapes|
