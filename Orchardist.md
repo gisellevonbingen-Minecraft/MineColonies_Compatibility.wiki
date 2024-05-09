@@ -10,7 +10,7 @@ Harvests fruits near Hut.
 |-|-|
 |Minecraft|Sweet Berries|
 |Ars Nouveau|Sourceberry|
-|Blue Skies|Brewberry|
+|Blue Skies|Brewberries|
 |Croptopia|Fruits|
-|Delightful|Salmpnberry|
+|Delightful|Salmonberries|
 |Pam's HarvestCraft 2|Fruits<br>Log Fruits|
