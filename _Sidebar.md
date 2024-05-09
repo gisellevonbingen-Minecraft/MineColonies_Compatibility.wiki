@@ -1,4 +1,7 @@
-<h1><a href="Home">Home</a></h1>
+<h1>Home</h1>
+<ul>
+	<li><a href="Home">Home</a>
+</ul>
 
 <h1>New Jobs</h1>
 <ul>
