@@ -1,7 +1,6 @@
 <h1>Home</h1>
 <ul>
 	<li><a href="Home">Home</a>
-	<li><a href="Compatibility-List">Compatibility List</a>
 </ul>
 
 <h1>New Jobs</h1>
