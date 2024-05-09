@@ -1,11 +1,14 @@
-# [Home](Home)<br>
+<h1><a href="Home">Home</a></h1>
 
-# New Jobs
+<h1>New Jobs</h1>
 
-[1. Gunner](Gunner)<br>
-[2. Orchardist](Ochardist)
+<ul>
+    <li><a href="Gunner">Gunner</a>
+    <li><a href="Orchardist">Orchardist</a>
+</ul>
 
+<h1>Tweak Jobs</h1>
 
-# Tweak Jobs
-
-[1. Farmer](Farmer)<br>
+<ul>
+    <li><a href="Farmer">Farmer</a>
+</ul>
