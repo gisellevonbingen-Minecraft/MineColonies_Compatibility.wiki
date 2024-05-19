@@ -13,6 +13,7 @@ You can teach Cooking recipe at 'Cooking Recipes with Cooking Pot' menu.
 
 # Cooking
 
+Need to place heated Cooking Pot in Building, you should place it.<br>
 Farmer's Cook will start cooking teached recipe automatically.<br>
 Put ingredients into Cooking pot, and take output.<br>
 Until stocked 1 stack of output for each recipes.<br>
