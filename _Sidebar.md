@@ -14,6 +14,7 @@
 <h1>Tweak Jobs</h1>
 <ul>
 	<li><a href="Farmer-‐-Plants">Farmer - Plants</a>
+	<li><a href="Assistant-Cook-‐-Farmer's-Delight">Assistant Cook - Farmer's Delight</a>
 </ul>
 
 <h1>Others</h1>
