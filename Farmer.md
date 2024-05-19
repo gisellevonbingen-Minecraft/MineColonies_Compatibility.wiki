@@ -1,5 +1,6 @@
 # Overview
 
+Some features are improved by this mod.<br>
 Support other mod's crop, plant more smoothly.
 
 # Supports
