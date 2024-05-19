@@ -1,5 +1,6 @@
 # Overview
 
+Gunner is new Job added by this mod.<br>
 Can hire from Guard Tower.<br>
 Uses a new tool type 'Gun'.
 
