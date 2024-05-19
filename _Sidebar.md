@@ -13,7 +13,7 @@
 
 <h1>Tweak Jobs</h1>
 <ul>
-	<li><a href="Farmer">Farmer</a>
+	<li><a href="Farmer-‐-Plants">Farmer - Plants</a>
 </ul>
 
 <h1>Others</h1>
