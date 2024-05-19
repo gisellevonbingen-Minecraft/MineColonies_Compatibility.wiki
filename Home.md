@@ -14,12 +14,12 @@ Check out sidebar -->
 |6|Croptopia|[Orchardist](Orchardist)|
 |7|Cyclic|[Orchardist](Orchardist)|
 |8|Delightful|[Orchardist](Orchardist)|
-|9|Farmer's Delight|[Farmer](Farmer)|
+|9|Farmer's Delight|[Farmer ‐ Plants](Farmer-‐-Plants)|
 |10|Oreberries Replanted|[Orchardist](Orchardist)|
-|11|Immersive Engineering|[Farmer](Farmer)<br>[Gunner](Gunner)|
+|11|Immersive Engineering|[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Gunner](Gunner)|
 |12|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
 |13|Polymorph|[Convenience](Other%20Compatibility#polymorph)|
 |14|Regions Unexplored|[Orchardist](Orchardist)|
 |15|The Undergarden|[Orchardist](Orchardist)|
-|16|Thermal Cultivation|[Farmer](Farmer)|
+|16|Thermal Cultivation|[Farmer ‐ Plants](Farmer-‐-Plants)|
 |17|Vinery|[Orchardist](Orchardist)|
