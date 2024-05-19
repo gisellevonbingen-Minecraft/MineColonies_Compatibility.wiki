@@ -15,3 +15,4 @@ You can teach Cooking recipe at 'Cutting Recipes with Knife' and 'Cooking Recipe
 # Crafting
 
 Assistant Cook wild start crafting after move to Cooking Pot or Cutting Board.
+In Cutting Recipe, output items are follows chance as is from original Recipe.
