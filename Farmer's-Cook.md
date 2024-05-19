@@ -20,3 +20,8 @@ Until stocked 1 stack of output for each recipes.<br>
 
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/233cd389-bae8-46bd-982f-effaf57ef010)
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/c63a1da3-6676-4a9a-8a57-6dd11036db47)
+
+# Accelerating
+
+Farmer's Cook will accelerate Cooking Pot ticks in every seconds.<br>
+Accelerating counts are follows `Adaptability`.
