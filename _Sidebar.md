@@ -7,6 +7,7 @@
 <ul>
 	<li><a href="Gunner">Gunner</a>
 	<li><a href="Orchardist">Orchardist</a>
+	<li><a href="Farmer's-Cook">Farmer's Cook</a>
 </ul>
 
 
