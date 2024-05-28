@@ -9,9 +9,7 @@ Harvests fruits near Hut.
 
 |Number|Mod Name|Fruits/Blocks|
 |-:|-|-| 
-|1|Minecraft|Sweet Berries
-Glow Berries
-Cocoa Beans|
+|1|Minecraft|Sweet Berries<br>Glow Berries<br>Cocoa Beans|
 |2|The Aether|Blue Berry|
 |3|Ars Nouveau|Sourceberry|
 |4|Blue Skies|Brewberries|
