@@ -28,7 +28,8 @@ Harvests fruits near Hut.
 ## Glow Berries
 
 For keep harvest glow berries, need place any block under from 2 heights cave vines.<br>
-Then orchardist will cut below vine, and vine will grow and try got berries.<br>
-Example
+Then orchardist will cut below vine, and vine will grow and get chance to got berries.<br>
+Example<br>
+
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/391ea89b-8c9c-49ec-b31f-dd30a16ae501)
 
