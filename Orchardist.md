@@ -9,7 +9,7 @@ Harvests fruits near Hut.
 
 |Number|Mod Name|Fruits/Blocks|
 |-:|-|-| 
-|1|Minecraft|Sweet Berries<br>Glow Berries<br>Cocoa Beans|
+|1|Minecraft|Sweet Berries<br>[Glow Berries](Glow-Berries)<br>Cocoa Beans|
 |2|The Aether|Blue Berry|
 |3|Ars Nouveau|Sourceberry|
 |4|Blue Skies|Brewberries|
@@ -22,3 +22,13 @@ Harvests fruits near Hut.
 |11|Regions Unexplored|Apple Oak Leaves<br>Salmonberry|
 |12|The Undergarden|Blisterberry<br>Underbean|
 |13|Vinery|Apple Leaves<br>Cherry Leaves<br>Grapes|
+
+# Notes
+
+## Glow Berries
+
+For keep harvest glow berries, need place any block under 2 blocks from cave vines.
+The orchardist will cut vine after it grown.
+
+![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/391ea89b-8c9c-49ec-b31f-dd30a16ae501)
+
