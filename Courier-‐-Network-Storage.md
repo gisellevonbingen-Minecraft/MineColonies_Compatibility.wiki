@@ -28,4 +28,4 @@ Colony master should have permissions for access network.
 
 https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/ed70ef7b-c6ab-47f9-9145-ff672f6f6fa8
 
-
+![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/3a81b93f-3354-41e0-9744-015c5e3d2099)
