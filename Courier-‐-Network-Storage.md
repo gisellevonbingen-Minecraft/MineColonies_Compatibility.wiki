@@ -23,3 +23,8 @@ This feature's ultimate goal is can be the citizen request to craft items to net
 4. Is is success if showing placed block at list.
 
 # Guide - Refined Storage
+
+Colony master need have permissions for access network.
+
+https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/4a5b4242-7d7f-4b01-8c3a-bd588f1f60f3
+
