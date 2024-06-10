@@ -4,7 +4,7 @@ Added 'Network Storage' tab in Warehouse building.<br>
 If some storage mods are installed, you can place blocks what link Warehouse and storage network(hereinafter referred to as 'Link Block').<br>
 Then courier can extract/insert items at storage network via that link block.<br>
 
-This feature's ultimate goal is can be the citizen request to craft items to networks.
+This feature's ultimate goal is allows citizen request to craft items to networks.
 
 # Supports - Modlist
 
@@ -24,7 +24,8 @@ This feature's ultimate goal is can be the citizen request to craft items to net
 
 # Guide - Refined Storage
 
-Colony master need have permissions for access network.
+Colony master should have permissions for access network.
 
-https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/4a5b4242-7d7f-4b01-8c3a-bd588f1f60f3
+https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/ed70ef7b-c6ab-47f9-9145-ff672f6f6fa8
+
 
