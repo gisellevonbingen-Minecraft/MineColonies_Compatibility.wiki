@@ -17,7 +17,7 @@
 	<li><a href="Assistant-Cook-‐-Farmer's-Delight">Assistant Cook - Farmer's Delight</a>
 	<li><a href="Archer-‐-Crossbow">Archer ‐ Crossbow</a>
 	<li><a href="Knight-‐-Axe">Knight ‐ Axe</a>
-        <li><a href="Courier---Network--Stroage">Courier - Network Storage</a>
+        <li><a href="Courier---Network--Storage">Courier - Network Storage</a>
 </ul>
 
 <h1>Others</h1>
