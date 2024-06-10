@@ -1,7 +1,7 @@
 # Overview
 
 Added 'Network Storage' tab in Warehouse building.<br>
-If some storage mods are installed, you can place blocks what link Warehouse and storage network(hereinafter referred to as 'Link Block').<br>
+If some storage mods are installed, you can place 'Link Block' what link Warehouse and storage network.<br>
 Then courier can extract/insert items at storage network via that link block.<br>
 
 This feature's ultimate goal is allows citizen request to craft items to networks.
