@@ -11,7 +11,7 @@ This feature's ultimate goal is allows citizen request to craft items to network
 |Number|Mod Name|Note|
 |-:|-|-|
 |1|[Refined Storage](#guide---refined-storage)|Done|
-|2|Applied Energistics 2|Done|
+|2|[Applied Energistics 2](#guide---applied-energistics-2)|Done|
 |3|Simple Storage Network|Planned|
 |4|Mekanism - QIO|Planned|
 
@@ -29,3 +29,5 @@ Colony master should have permissions for access network.
 https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/ed70ef7b-c6ab-47f9-9145-ff672f6f6fa8
 
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/3a81b93f-3354-41e0-9744-015c5e3d2099)
+
+# Guide - Applied Energistics 2
