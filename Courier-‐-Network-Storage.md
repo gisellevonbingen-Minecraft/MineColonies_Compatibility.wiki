@@ -36,5 +36,7 @@ https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/
 The link block name is 'ME Terminal for Colonist'.<br>
 Place that terminal at ME Cable in Warehouse building.
 
+https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/1fa218a8-d8cc-4684-a957-16083a67bbc1
+
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/e2b51814-4195-4376-9ead-eb19aced7050)
 
