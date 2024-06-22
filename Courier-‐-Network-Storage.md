@@ -29,9 +29,12 @@ The link block name was changed to 'Grid for Colonist'.
 
 https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/ed70ef7b-c6ab-47f9-9145-ff672f6f6fa8
 
-![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/3a81b93f-3354-41e0-9744-015c5e3d2099)
+![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/632692be-93dd-44e0-9cf8-4fffa1cb9442)
 
 # Guide - Applied Energistics 2
 
 The link block name is 'ME Terminal for Colonist'.<br>
 Place that terminal at ME Cable in Warehouse building.
+
+![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/e2b51814-4195-4376-9ead-eb19aced7050)
+
