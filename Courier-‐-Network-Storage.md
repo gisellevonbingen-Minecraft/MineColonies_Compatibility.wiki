@@ -25,6 +25,7 @@ This feature's ultimate goal is allows citizen request to craft items to network
 # Guide - Refined Storage
 
 Colony master should have permissions for access network.
+The link block name was changed to 'Grid for Colonist'.
 
 https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/ed70ef7b-c6ab-47f9-9145-ff672f6f6fa8
 
