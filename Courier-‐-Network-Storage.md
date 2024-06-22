@@ -11,7 +11,7 @@ This feature's ultimate goal is allows citizen request to craft items to network
 |Number|Mod Name|Note|
 |-:|-|-|
 |1|[Refined Storage](#guide---refined-storage)|Done|
-|2|Applied Energistics 2|Planned|
+|2|Applied Energistics 2|Done|
 |3|Simple Storage Network|Planned|
 |4|Mekanism - QIO|Planned|
 
