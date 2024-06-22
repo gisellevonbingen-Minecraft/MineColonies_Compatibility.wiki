@@ -24,7 +24,7 @@ This feature's ultimate goal is allows citizen request to craft items to network
 
 # Guide - Refined Storage
 
-Colony master should have permissions for access network.
+Colony master should have permissions for access network.<br>
 The link block name was changed to 'Grid for Colonist'.
 
 https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/ed70ef7b-c6ab-47f9-9145-ff672f6f6fa8
@@ -33,5 +33,5 @@ https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/
 
 # Guide - Applied Energistics 2
 
-The link block name is 'ME Terminal for Colonist'.
+The link block name is 'ME Terminal for Colonist'.<br>
 Place that terminal at ME Cable in Warehouse building.
