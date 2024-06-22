@@ -32,3 +32,6 @@ https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/3a81b93f-3354-41e0-9744-015c5e3d2099)
 
 # Guide - Applied Energistics 2
+
+The link block name is 'ME Terminal for Colonist'.
+Place that terminal at ME Cable in Warehouse building.
