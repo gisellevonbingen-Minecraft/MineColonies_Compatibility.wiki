@@ -1,3 +1,5 @@
-WIP
+### Plants
 
-[Plants](Farmer-‐-Plants)
+[See Plants](Farmer-‐-Plants)
+
+### Farmlands
