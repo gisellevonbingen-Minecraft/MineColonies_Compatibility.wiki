@@ -9,4 +9,7 @@ Support other mod's crop, plant and farmland more smoothly.
 
 # Farmlands
 
-When Farmers till dirt and soil, that blocks will changes to appropriate farmland instead of Vanilla Farmland.
+When Farmers till dirt and soil,<br>
+That blocks will changes to appropriate farmland instead of Vanilla Farmland.
+
+![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/170fedcd-3673-4429-a2c2-e94849b5f025)
