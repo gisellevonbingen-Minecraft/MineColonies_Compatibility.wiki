@@ -15,7 +15,7 @@ Most farmland will be compatible.
 
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/170fedcd-3673-4429-a2c2-e94849b5f025)
 
-## Checked Dirts
+## Tested Dirts
 
 |Mod Name|Dirt|
 |-|-|
