@@ -14,3 +14,13 @@ That blocks will changes to appropriate farmland instead of Vanilla Farmland.<br
 Most farmland will be compatible.
 
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/170fedcd-3673-4429-a2c2-e94849b5f025)
+
+## Checked
+
+|Mod Name|Dirt|
+|-|-|
+|Blue Skies|Lunar Dirt<br>Turquoise Dirt|
+|Farmer's Delight|Rich Soil|
+|The Aether|Aether Dirt|
+|The Undergarden|Deepsoil|
+|Regions Unexplored|Peat Dirt<br>Silt Dirt|
