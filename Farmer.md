@@ -1,5 +1,5 @@
-### Plants
+# Plants
 
 [See Plants](Farmer-‐-Plants)
 
-### Farmlands
+# Farmlands
