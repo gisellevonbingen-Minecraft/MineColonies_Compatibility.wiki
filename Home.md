@@ -13,9 +13,9 @@ Check out sidebar -->
 |5|Croptopia|[Orchardist](Orchardist)|
 |6|Cyclic|[Orchardist](Orchardist)|
 |7|Delightful|[Orchardist](Orchardist)|
-|8|Farmer's Delight|[Farmer](Farmer#supports-plants)<br>[Farmer's Cook](Farmer's-Cook)<br>[Assistant Cook](Assistant-Cook-‐-Farmer's-Delight)|
+|8|Farmer's Delight|[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Farmer's Cook](Farmer's-Cook)<br>[Assistant Cook](Assistant-Cook-‐-Farmer's-Delight)|
 |9|Oreberries Replanted|[Orchardist](Orchardist)|
-|10|Immersive Engineering|[Farmer](Farmer#supports-plants)<br>[Gunner](Gunner)|
+|10|Immersive Engineering|[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Gunner](Gunner)|
 |11|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
 |12|Polymorph|[Convenience](Other%20Compatibility#polymorph)|
 |13|Refined Storage|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
@@ -23,5 +23,5 @@ Check out sidebar -->
 |15|Reliquary Reincarnations|[Gunner](Gunner)|
 |16|The Undergarden|[Orchardist](Orchardist)|
 |17|The Aether|[Orchardist](Orchardist)|
-|18|Thermal Cultivation|[Farmer](Farmer#supports-plants)|
+|18|Thermal Cultivation|[Farmer ‐ Plants](Farmer-‐-Plants)|
 |19|Vinery|[Orchardist](Orchardist)|
