@@ -23,5 +23,6 @@ Check out sidebar -->
 |15|Reliquary Reincarnations|[Gunner](Gunner)|
 |16|The Aether|[Orchardist](Orchardist)|
 |17|The Undergarden|[Orchardist](Orchardist)|
-|18|Thermal Cultivation|[Farmer ‐ Plants](Farmer-‐-Plants)|
-|19|Vinery|[Orchardist](Orchardist)|
+|18|Simple Storage Network|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
+|19|Thermal Cultivation|[Farmer ‐ Plants](Farmer-‐-Plants)|
+|20|Vinery|[Orchardist](Orchardist)|
