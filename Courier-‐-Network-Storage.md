@@ -45,3 +45,7 @@ https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/
 # Guide - Simple Storage Network
 
 The link block name is 'Storage Inventory for Colonist'.<br>
+
+![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/49043cdc-bc6e-4a48-9638-1304c162bd95)
+
+https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/ca38ce56-5e31-444b-bde7-08a1064ea042
