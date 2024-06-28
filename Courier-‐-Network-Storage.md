@@ -12,8 +12,10 @@ This feature's ultimate goal is allows citizen request to craft items to network
 |-:|-|-|
 |1|[Refined Storage](#guide---refined-storage)|Done|
 |2|[Applied Energistics 2](#guide---applied-energistics-2)|Done|
-|3|Simple Storage Network|Planned|
+|3|[Simple Storage Network](#guide---simple-storage-network|Done|
 |4|Mekanism - QIO|Planned|
+|5|Storage Drawers|Planned|
+|6|Functional Storage|Planned|
 
 # Steps
 
@@ -40,3 +42,6 @@ https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/
 
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/e2b51814-4195-4376-9ead-eb19aced7050)
 
+# Guide - Simple Storage Network
+
+The link block name is 'Storage Inventory for Colonist'.<br>
