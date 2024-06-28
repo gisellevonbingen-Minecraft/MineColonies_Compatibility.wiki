@@ -12,7 +12,7 @@ This feature's ultimate goal is allows citizen request to craft items to network
 |-:|-|-|
 |1|[Refined Storage](#guide---refined-storage)|Done|
 |2|[Applied Energistics 2](#guide---applied-energistics-2)|Done|
-|3|[Simple Storage Network](#guide---simple-storage-network|Done|
+|3|[Simple Storage Network](#guide---simple-storage-network)|Done|
 |4|Mekanism - QIO|Planned|
 |5|Storage Drawers|Planned|
 |6|Functional Storage|Planned|
