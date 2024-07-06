@@ -20,13 +20,13 @@ There are should placed in Building area.<br>
 Fluid Tank means generally, it refers to a tileentity that contains fluid.<br>
 Like a Mekanism's Fluid Tank.
 
-* Fluid Tank Example
+## Fluid Tank Example
 
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/e2369db5-ec65-433f-a0df-89cf1a95a286)
 
 https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/2fbc30fa-9351-4337-8e21-e085a261ee9b
 
-* Liquid Block Example
+## Liquid Block Example
 
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/9fd486c9-b3bd-45f7-80a8-9c18bb1ecf5b)
 
