@@ -1,1 +1,34 @@
-WIP
+# Overview
+
+Fluid Manager is new Job added by this mod.<br>
+Fills bucket with requested fluid and Pickup lava from near cauldron.<br>
+Can teach bucket filling recipes, and need fluid tank or liquid blocks for work.<br>
+Can hire from Courier's Hut.<br>
+
+# Teach Recipe
+
+You can teach Bucket Filling recipe at 'Bucket Filling Recipes' menu.
+
+![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/202e3b52-381f-47cd-9c7c-31d794c6b2da)
+
+![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/25b177c2-9638-45fc-88e5-b6637f1a8008)
+
+# Bucket Filling
+
+For works, need Fluid Tank or Liquid block.<br>
+There are should placed in Building area.<br>
+Fluid Tank means generally, it refers to a tileentity that contains fluid.<br>
+Like a Mekanism's Fluid Tank.
+
+* Fluid Tank Example
+
+![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/e2369db5-ec65-433f-a0df-89cf1a95a286)
+
+https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/2fbc30fa-9351-4337-8e21-e085a261ee9b
+
+* Liquid Block Example
+
+![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/9fd486c9-b3bd-45f7-80a8-9c18bb1ecf5b)
+
+https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/e82c7692-9588-4b61-a269-3ac8872aa6dd
+
