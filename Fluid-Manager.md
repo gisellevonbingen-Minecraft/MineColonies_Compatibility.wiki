@@ -32,3 +32,9 @@ https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/
 
 https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/e82c7692-9588-4b61-a269-3ac8872aa6dd
 
+# Pickup Lava from Cauldron
+
+Fluid Manager will search Lava Cauldron from around Hut.<br>
+If have Bucket, go to Lava Cauldron and try to pickup Lava.
+
+https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/9a5fc66e-7484-4d58-a7f7-5f08280707b2
