@@ -5,8 +5,8 @@ Also can craft Smiting Templates. (since 1.20.1)<br>
 
 # Teach Gear Upgrading Recipes
 
-Minecraft netherite equipment recipes are can be conflict with MineColonies's recipes.
-Disable MineColonies's recipes or Don't teach that recipes from this.
+Minecraft netherite equipment recipes are can be conflict with MineColonies's recipes.<br>
+Disable MineColonies's recipes or Don't teach that recipes from this.<br>
 
 ![image](https://github.com/user-attachments/assets/63492b18-38c7-4bd2-9f52-8ff6c5387c59)
 
@@ -22,8 +22,8 @@ So teaching Smithing Template Crafting Recipes is necessary.
 
 ![image](https://github.com/user-attachments/assets/9b06b72d-237b-4354-b56e-5d18b6634a0f)
 
-If recipe is identified as copying smithing template recipe, remove items same with result in Ingredients.
-Then when colonist craft that, need exist that smithing template in 'Template Inventory' as much removed count.
+If recipe is identified as copying smithing template recipe, remove items same with result in Ingredients.<br>
+Then when colonist craft that, need exist that smithing template in 'Template Inventory' as much removed count.<br>
 (Will be not consumed)
 
 
