@@ -14,9 +14,9 @@ Disable MineColonies's recipes or Don't teach that recipes from this.<br>
 
 # Teach Smithing Template Crafting Recipes (Since 1.20.1)
 
-Blacksmith needs 2 Smithing Templates and return 1 after crafting.
-This is for prevent use Smithig Template without copy it.
-So teaching Smithing Template Crafting Recipes is necessary.
+Blacksmith needs 2 Smithing Templates and return 1 after crafting.<br>
+This is for prevent use Smithig Template without copy it.<br>
+So teaching Smithing Template Crafting Recipes is necessary.<br>
 
 ![image](https://github.com/user-attachments/assets/0901c5bd-611d-4de1-9055-d36984f51737)
 
