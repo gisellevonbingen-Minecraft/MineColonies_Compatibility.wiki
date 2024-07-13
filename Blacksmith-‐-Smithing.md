@@ -8,7 +8,7 @@ Also can craft Smiting Templates. (since 1.20.1)<br>
 Minecraft netherite equipment recipes are can be conflict with MineColonies's recipes.<br>
 Disable MineColonies's recipes or Don't teach that recipes from this.<br>
 
-![image](https://github.com/user-attachments/assets/63492b18-38c7-4bd2-9f52-8ff6c5387c59)
+![image](https://github.com/user-attachments/assets/2d49e98a-a82c-4281-ac77-93cac694feb0)
 
 ![image](https://github.com/user-attachments/assets/2a91959e-f469-4f54-9c2f-3ee890ce896b)
 
