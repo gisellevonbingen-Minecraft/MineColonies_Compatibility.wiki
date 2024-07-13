@@ -23,9 +23,10 @@ So teaching Smithing Template Crafting Recipes is necessary.
 ![image](https://github.com/user-attachments/assets/9b06b72d-237b-4354-b56e-5d18b6634a0f)
 
 If recipe is identified as copying smithing template recipe, remove items same with result in the ingredients.<br>
-Then when colonist craft that, need exist that smithing template in 'Template Inventory' as much removed count.<br>
+Then when colonist craft that, need to exist that same smithing template in 'Template Inventory' as much removed count.<br>
 (Will be not consumed)
 
-
 # Demo (1.20.1)
+
+https://github.com/user-attachments/assets/50ca17da-5aad-402a-92cd-42cdf554254d
 
