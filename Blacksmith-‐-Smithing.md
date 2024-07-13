@@ -1,1 +1,29 @@
-WIP
+# Overview
+
+Blacksmith can upgrade items using 'minecraft:smithing' recipes.<br>
+Also can craft Smiting Templates. (since 1.20.1)<br>
+
+# Teach Gear Upgrading Recipes
+
+Minecraft netherite equipment recipes are can be conflict with MineColonies's recipes.
+Disable MineColonies's recipes or Don't teach that recipes from this.
+
+![image](https://github.com/user-attachments/assets/63492b18-38c7-4bd2-9f52-8ff6c5387c59)
+
+![image](https://github.com/user-attachments/assets/2a91959e-f469-4f54-9c2f-3ee890ce896b)
+
+# Teach Smithing Template Crafting Recipes (Since 1.20.1)
+
+Blacksmith needs 2 Smithing Templates and return 1 after crafting.
+This is for prevent use Smithig Template without copy it.
+So teaching Smithing Template Crafting Recipes is necessary.
+
+![image](https://github.com/user-attachments/assets/0901c5bd-611d-4de1-9055-d36984f51737)
+
+![image](https://github.com/user-attachments/assets/9b06b72d-237b-4354-b56e-5d18b6634a0f)
+
+If recipe is identified as copying smithing template recipe, remove items same with result in Ingredients.
+Then when colonist craft that, need exist that smithing template in 'Template Inventory' as much removed count.
+(Will be not consumed)
+
+
