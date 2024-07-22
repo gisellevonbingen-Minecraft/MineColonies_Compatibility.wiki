@@ -1,7 +1,7 @@
 # Overview
 
 Removed.<br>
-Cooking and Cutting be handled by Cookassistant/Chef.
+[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight) can craft items using Farmers' Delight's Cooking/Cutting recipes.<br>
 
 # Overview (Before)
 
