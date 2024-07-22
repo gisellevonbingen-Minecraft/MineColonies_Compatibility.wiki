@@ -1,6 +1,6 @@
 # Overview
 
-Assistant Cook can craft items using Farmers' Delight's Cooking/Cutting recipes.<br>
+Assistant Cook(Chef) can craft items using Farmers' Delight's Cooking/Cutting recipes.<br>
 Need a 'Knife' tool and Cutting Board in building for Cutting Recipe.<br>
 In Cooking Recipe, need to place heated Cooking Pot.
 
