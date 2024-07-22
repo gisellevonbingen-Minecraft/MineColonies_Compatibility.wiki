@@ -1,5 +1,10 @@
 # Overview
 
+Removed.<br>
+Cooking and Cutting be handled by Cookassistant/Chef.
+
+# Overview (Before)
+
 Farmer's Cook is new Job added by this mod.<br>
 Cooks using Farmer's Delight mod's Cooking Pot and hands out food to colonists<br>
 Can hire from Restaurant.<br>
