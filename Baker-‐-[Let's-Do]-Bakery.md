@@ -29,7 +29,6 @@ Need place 'Caking Station' in building. (in 1.19.2, that name is 'Baking Statio
 ## Stove Recipes
 
 Need place any Stove or Oven in building.<br>
-Reference ['#bakery:stove'](https://github.com/satisfyu/Bakery/blob/1.20.1/common/src/main/resources/data/bakery/tags/blocks/stove.json) tag please.
 
 ![image](https://github.com/user-attachments/assets/42f73c90-9ab7-4919-9e22-906c877e57ba)
 
