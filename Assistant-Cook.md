@@ -6,5 +6,5 @@ Including contents of 'Chef(Since 1.20.1)'.
 
 |Number|Mod Name|
 |-:|-|
-|1|[Farmer's Delight]((Assistant-Cook-‐-Farmer's-Delight))|
+|1|[Farmer's Delight](Assistant-Cook-‐-Farmer's-Delight)|
 |2|[[Let's Do] Bakery](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)|
