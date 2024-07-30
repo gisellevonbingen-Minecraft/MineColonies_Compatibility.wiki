@@ -10,7 +10,7 @@ Need to place a Small Cooking Pot in building for Recipe.
 # Crafting
 
 Assistant Cook will start crafting after move to Small Cooking Pot.<br>
-Need place heat source under Cooking Pot.<br>
+Need place heat source under the Cooking Pot.<br>
 Reference ['#bakery:stove'](https://github.com/satisfyu/Bakery/blob/1.20.1/common/src/main/resources/data/bakery/tags/blocks/stove.json) tag please.
 
 ![image](https://github.com/user-attachments/assets/8f0bc1c4-5de6-4269-9662-770762b3b92c)
