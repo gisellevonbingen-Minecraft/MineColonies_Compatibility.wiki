@@ -16,3 +16,11 @@ You can teach Cooking recipe at 'Cutting Recipes with Knife' and 'Cooking Recipe
 
 Assistant Cook will start crafting after move to Cooking Pot or Cutting Board.<br>
 In Cutting Recipe, output items are follows chance as is from original Recipe.
+
+# Cooking Recipes
+
+Need to place heated Cooking Pot.<br>
+Reference ['#farmersdelight:heat_sources'](https://github.com/vectorwing/FarmersDelight/blob/1.20/src/generated/resources/data/farmersdelight/tags/blocks/heat_sources.json) tag please.
+
+
+![image](https://github.com/user-attachments/assets/f863d77b-ebf0-4e08-8cd1-700cc920fabf)
