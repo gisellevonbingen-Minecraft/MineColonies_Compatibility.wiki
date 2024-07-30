@@ -1,8 +1,7 @@
 # Overview
 
 Assistant Cook(Chef) can craft items using [Let's Do] Bakery's Small Cooking Pot recipes.<br>
-Need to place a Small Cooking Pot in building for Recipe.<br>
-And should place heat source under Cooking Pot.
+Need to place a Small Cooking Pot in building for Recipe.
 
 # Teach Recipe
 
