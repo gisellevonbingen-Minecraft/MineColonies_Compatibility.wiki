@@ -10,7 +10,7 @@ And should place heat source under Cooking Pot.
 
 # Crafting
 
-Assistant Cook will start crafting after move to Crafting Bowl.<br>
-In Cutting Recipe, output items are follows chance as is from original Recipe.
+Assistant Cook will start crafting after move to Small Cooking Pot.<br>
+Need place heat source under Cooking Pot.
 
 ![image](https://github.com/user-attachments/assets/8f0bc1c4-5de6-4269-9662-770762b3b92c)
