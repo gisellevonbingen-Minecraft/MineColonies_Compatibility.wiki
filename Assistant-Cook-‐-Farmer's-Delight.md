@@ -19,7 +19,7 @@ In Cutting Recipe, output items are follows chance as is from original Recipe.
 
 # Cooking Recipes
 
-Need to place heated Cooking Pot.<br>
+Need to place heat source under the Cooking Pot.<br>
 Reference ['#farmersdelight:heat_sources'](https://github.com/vectorwing/FarmersDelight/blob/1.20/src/generated/resources/data/farmersdelight/tags/blocks/heat_sources.json) tag please.
 
 
