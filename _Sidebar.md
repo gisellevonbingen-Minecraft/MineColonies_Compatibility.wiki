@@ -15,7 +15,7 @@
 <h1>Tweak Jobs</h1>
 <ul>
 	<li><a href="Archer-‐-Crossbow">Archer ‐ Crossbow</a>
-	<li><a href="Assistant-Cook-‐-Farmer's-Delight">Assistant Cook - Farmer's Delight</a>
+	<li><a href="Assistant-Cook">Assistant Cook</a>
 	<li><a href="Blacksmith-‐-Smithing">Blacksmith ‐ Smithing</a>
         <li><a href="Courier-‐-Network-Storage">Courier - Network Storage</a>
 	<li><a href="Farmer">Farmer</a>
