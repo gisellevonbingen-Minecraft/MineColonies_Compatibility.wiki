@@ -6,6 +6,8 @@ Baker can craft items using [Let's Do] Bakery's blocks.
 
 ## Crafting Recipes
 
+Can teach yeast recipe.
+
 ![image](https://github.com/user-attachments/assets/b9ea7588-e751-4d21-a31f-ca1f63308cf7)
 
 ## Crafting Bowl Recipes (Since 1.20.1)
