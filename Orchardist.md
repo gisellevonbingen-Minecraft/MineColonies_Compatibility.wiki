@@ -17,11 +17,12 @@ Harvests fruits near Hut.
 |6|Croptopia|Fruits|
 |7|Cyclic|Apple Sprouts|
 |8|Delightful|Salmonberries|
-|9|[Let's Do] Vinery|Apple Leaves<br>Cherry Leaves<br>Grapes|
-|10|Oreberries Replanted|Oreberries|
-|11|Pam's HarvestCraft 2|Fruits<br>Log Fruits|
-|12|Regions Unexplored|Apple Oak Leaves<br>Salmonberry|
-|13|The Undergarden|Blisterberry<br>Underbean|
+|9|Farmer's Delight|Mushroom Colonies<br>Rice|
+|10|[Let's Do] Vinery|Apple Leaves<br>Cherry Leaves<br>Grapes|
+|11|Oreberries Replanted|Oreberries|
+|12|Pam's HarvestCraft 2|Fruits<br>Log Fruits|
+|13|Regions Unexplored|Apple Oak Leaves<br>Salmonberry|
+|14|The Undergarden|Blisterberry<br>Underbean|
 
 # Notes
 
