@@ -13,7 +13,7 @@ Check out sidebar -->
 |5|Croptopia|[Orchardist](Orchardist)|
 |6|Cyclic|[Orchardist](Orchardist)|
 |7|Delightful|[Orchardist](Orchardist)|
-|8|Farmer's Delight|[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Farmer's Cook(Removed)](Farmer's-Cook)|
+|8|Farmer's Delight|[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Orchardist](Orchardist)<br>[Farmer's Cook(Removed)](Farmer's-Cook)|
 |9|Oreberries Replanted|[Orchardist](Orchardist)|
 |10|Immersive Engineering|[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Gunner](Gunner)|
 |11|[Let's Do] Bakery|[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)<br>[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)|
