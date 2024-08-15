@@ -1,0 +1,12 @@
+# Overview
+
+Carpenter can craft items using [Let's Do] Meadow's Woodcutter.
+
+# Teach Recipes
+
+* Supported Polymorph mod.
+* Need Woodcutter block be placed in building.
+
+![image](https://github.com/user-attachments/assets/c7cf1b15-2b4e-407e-adc8-ba940dade035)
+
+![image](https://github.com/user-attachments/assets/4f741eed-64fa-4beb-bf3a-77488d15d661)
