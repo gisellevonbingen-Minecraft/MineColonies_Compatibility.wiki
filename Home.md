@@ -18,6 +18,8 @@ Check out sidebar -->
 |10|Oreberries Replanted|[Orchardist](Orchardist)|
 |11|Immersive Engineering|[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Gunner](Gunner)|
 |12|[Let's Do] Bakery|[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)<br>[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)|
+|12|[Let's Do] Candlelight|[Assistant Cook(Chef)](Assistant-Cook)|
+|12|[Let's Do] Meadow|[Carpenter](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Assistant Cook(Chef)](Assistant-Cook)|
 |13|[Let's Do] Vinery|[Orchardist](Orchardist)|
 |14|JEI|[Convenience](Other%20Compatibility#jei)|
 |15|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
