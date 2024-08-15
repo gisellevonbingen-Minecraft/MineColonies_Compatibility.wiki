@@ -14,7 +14,7 @@ Check out sidebar -->
 |6|Cyclic|[Orchardist](Orchardist)|
 |7|Delightful|[Orchardist](Orchardist)|
 |8|ewewukek's Musket Mod|[Gunner](Gunner)|
-|9|Farmer's Delight|[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Orchardist](Orchardist)<br>[Farmer's Cook(Removed)](Farmer's-Cook)|
+|9|Farmer's Delight|[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Orchardist](Orchardist)<br>[~~Farmer's Cook(Removed)~~](Farmer's-Cook)|
 |10|Oreberries Replanted|[Orchardist](Orchardist)|
 |11|Immersive Engineering|[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Gunner](Gunner)|
 |12|[Let's Do] Bakery|[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)|
