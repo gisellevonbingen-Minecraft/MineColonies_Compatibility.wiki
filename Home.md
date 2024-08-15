@@ -17,9 +17,9 @@ Check out sidebar -->
 |9|Farmer's Delight|[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Orchardist](Orchardist)<br>[Farmer's Cook(Removed)](Farmer's-Cook)|
 |10|Oreberries Replanted|[Orchardist](Orchardist)|
 |11|Immersive Engineering|[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Gunner](Gunner)|
-|12|[Let's Do] Bakery|[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)<br>[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)|
+|12|[Let's Do] Bakery|[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)|
 |13|[Let's Do] Candlelight|[Assistant Cook(Chef)](Assistant-Cook)|
-|14|[Let's Do] Meadow|[Carpenter](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Assistant Cook(Chef)](Assistant-Cook)|
+|14|[Let's Do] Meadow|[Assistant Cook(Chef)](Assistant-Cook)<br>[Carpenter](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)|
 |15|[Let's Do] Vinery|[Orchardist](Orchardist)|
 |16|JEI|[Convenience](Other%20Compatibility#jei)|
 |17|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
