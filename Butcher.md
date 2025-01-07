@@ -12,3 +12,5 @@ Dismember carcasses to obtain meats, hides, or by-products.
 |1|Butcher's Delight|All Carcasses|Need to place `Meat Hook` or `Leather Tanner` in hut.<br>Drops extra items if `Butcher's Delight Foods` mod installed.|
 
 ![image](https://github.com/user-attachments/assets/ccba01c8-93f0-4ed1-9f70-85b7dcb4e04e)
+
+![image](https://github.com/user-attachments/assets/59b4600d-5a69-4185-8923-7e400f906892)
