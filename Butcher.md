@@ -1,0 +1,12 @@
+# Overview
+
+Orchardist is new Job added by this mod.<br>
+Can hire from Any Husbandry Hut.<br>
+Uses a tool type 'Axe' or 'Knife' or 'Shear'.<br>
+Dismember carcasses to obtain meats, hides, or by-products.
+
+# Supports
+
+|Number|Mod Name|Items/Blocks|Note|
+|-:|-|-|-|
+|1|Butcher's Delight|All Carcasses|Need to place `Meat Hook` or `Leather Tanner` in hut.|
