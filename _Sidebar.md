@@ -8,6 +8,7 @@
 	<li><a href="Gunner">Gunner</a>
 	<li><a href="Orchardist">Orchardist</a>
 	<li><a href="Fluid-Manager">Fluid Manager</a>
+	<li><a href="Butcher">Butcher</a>
 	<li><a href="Farmer's-Cook">Farmer's Cook(Removed)</a>
 </ul>
 
