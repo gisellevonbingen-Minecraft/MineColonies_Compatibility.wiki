@@ -1,7 +1,7 @@
 # Overview
 
 Orchardist is new Job added by this mod.<br>
-Can hire from Any Husbandry Hut.<br>
+Can hire from Any Husbandry Huts.<br>
 Uses a tool type 'Axe' or 'Knife' or 'Shear'.<br>
 Dismember carcasses to obtain meats, hides, or by-products.
 
