@@ -5,7 +5,7 @@ Can hire from Forester's Hut. (Can hire Forester at same time.)<br>
 Uses a tool type 'Shear'.<br>
 Harvests fruits near Hut.
 
-# Supports
+# Supported Mods
 
 |Number|Mod Name|Fruits/Blocks|
 |-:|-|-| 
