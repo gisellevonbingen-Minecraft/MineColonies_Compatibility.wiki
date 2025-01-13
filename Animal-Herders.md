@@ -8,5 +8,11 @@ In example, [`Farmer's Delight's Ham`](https://github.com/vectorwing/FarmersDeli
 
 ![image](https://github.com/user-attachments/assets/47cb6533-8a1d-45f1-9829-230187c2c78d)
 
+# Support Mods
+
+|Number|Mod Name|Note|
+|-:|-|-|
+|1|Butchercraft|Herders|
+|2|Butcher's Delight|Herders|
 
 
