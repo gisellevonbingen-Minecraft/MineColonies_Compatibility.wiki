@@ -2,7 +2,7 @@
 
 Including contents of 'Chef(Since 1.20.1)'.
 
-# Compatibility List
+# Supported Mods
 
 |Number|Mod Name|Recipes|
 |-:|-|-|
