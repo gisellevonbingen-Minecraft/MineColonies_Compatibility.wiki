@@ -2,8 +2,8 @@
 
 |Number|Mod Name|Note|
 |-:|-|-|
-|1|Butchercraft|Herders|
-|2|Butcher's Delight|Herders|
+|1|Butchercraft|Can use `Butcher Knife` and get carcass from animals.|
+|2|Butcher's Delight|Can use `Cleaver` and get carcass from animals.
 |3|Farmer's Delight|Can use knife and get extra drops.(e.g. Ham)|
 |3|Delightful|Can get extra drops when use knife.(e.g. Animal Fat)|
 
