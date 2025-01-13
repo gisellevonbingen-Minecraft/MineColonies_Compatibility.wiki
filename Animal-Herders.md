@@ -1,4 +1,4 @@
-# Support Mods
+# Supported Mods
 
 |Number|Mod Name|Note|
 |-:|-|-|
