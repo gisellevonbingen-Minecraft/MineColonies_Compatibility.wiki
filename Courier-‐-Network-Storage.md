@@ -6,7 +6,7 @@ Then courier can extract/insert items at storage network via link block.<br>
 
 This feature's ultimate goal is allows citizen request to craft items to networks.
 
-# Supports - Modlist
+# Supported Mods
 
 |Number|Mod Name|Note|
 |-:|-|-|
