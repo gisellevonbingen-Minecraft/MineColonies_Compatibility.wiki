@@ -2,7 +2,7 @@
 
 Check out sidebar -->
 
-# Compatibility List
+# Supported Mods
 
 |Number|Mod Name|Features|
 |-:|-|-|
