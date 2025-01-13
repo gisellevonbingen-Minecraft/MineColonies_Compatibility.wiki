@@ -9,8 +9,8 @@ Check out sidebar -->
 |1|Applied Energistics 2|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
 |2|Ars Nouveau|[Orchardist](Orchardist)|
 |3|Blue Skies|[Orchardist](Orchardist)|
-|4|Butcher's Delight|[Butcher](Butcher)|
-|5|Butcher's Delight Foods|[Butcher](Butcher)|
+|4|Butchercraft|[Butcher](Butcher)|
+|5|Butcher's Delight<br>Butcher's Delight Foods|[Butcher](Butcher)|
 |6|Cobblemon|[Orchardist](Orchardist)|
 |7|Croptopia|[Orchardist](Orchardist)|
 |8|Cyclic|[Orchardist](Orchardist)|
