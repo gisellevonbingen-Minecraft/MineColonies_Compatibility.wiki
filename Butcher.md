@@ -5,7 +5,7 @@ Can hire from Any Husbandry Huts.<br>
 Uses a tool type [`Butcher Tool('Axe' or 'Knife')`](Animal-Herders) or `Shear` or more extra tools.<br>
 Dismember carcasses to obtain meats, hides, or by-products.
 
-# Supports
+# Supported Mods
 
 |Number|Mod Name|Items/Blocks|Note|
 |-:|-|-|-|
