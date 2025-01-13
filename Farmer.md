@@ -5,7 +5,16 @@ Support other mod's crop, plant and farmland more smoothly.
 
 # Plants
 
-[See Plants](Farmer-‐-Plants)
+Support other mod's crop, plant more smoothly.
+
+## Supported Mods
+
+|Mod Name|Crops/Blocks|
+|-|-|
+|Farmer's Delight|Tomato|
+|Immersive Engineering|Industrial Hemp|
+|Thermal Cultivation|Perennial Crops|
+
 
 # Farmlands
 
