@@ -9,7 +9,7 @@ Dismember carcasses to obtain meats, hides, or by-products.
 
 |Number|Mod Name|Items/Blocks|Note|
 |-:|-|-|-|
-|1|Butchercraft|All Carcasses, Hides, Heads|Need to place `Meat Hook` or `Butcher Block` in hut<br>Can skip steps what using bottle/bucket for get blood bottle/bucket for dismember.|
+|1|Butchercraft|All Carcasses, Hides, Heads|Need to place `Meat Hook` or `Butcher Block` in hut<br>Can skip steps what using bottle/bucket for get blood bottle/bucket when dismember.|
 |2|Butcher's Delight|All Carcasses and some Hides|Need to place `Meat Hook` or `Leather Tanner` in hut.<br>Drops extra items if `Butcher's Delight Foods` mod installed.|
 
 # Example - Butchercraft
