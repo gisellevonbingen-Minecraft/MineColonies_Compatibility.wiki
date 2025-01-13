@@ -14,9 +14,9 @@ Check out sidebar -->
 |6|Cobblemon|[Orchardist](Orchardist)|
 |7|Croptopia|[Orchardist](Orchardist)|
 |8|Cyclic|[Orchardist](Orchardist)|
-|9|Delightful|[Orchardist](Orchardist)<br>[Animal Heders](Animal-Heders)|
+|9|Delightful|[Orchardist](Orchardist)<br>[Animal Herders](Animal-Herders)|
 |10|ewewukek's Musket Mod|[Gunner](Gunner)|
-|11|Farmer's Delight|[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Orchardist](Orchardist)<br>[~~Farmer's Cook(Removed)~~](Farmer's-Cook)<br>Stonemason, Forester<br>[Animal Heders](Animal-Heders)|
+|11|Farmer's Delight|[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Orchardist](Orchardist)<br>[~~Farmer's Cook(Removed)~~](Farmer's-Cook)<br>Stonemason, Forester<br>[Animal Herders](Animal-Herders)|
 |12|Oreberries Replanted|[Orchardist](Orchardist)|
 |13|Immersive Engineering|[Farmer ‐ Plants](Farmer-‐-Plants)<br>[Gunner](Gunner)|
 |14|[Let's Do] Bakery|[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)|
