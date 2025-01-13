@@ -14,6 +14,9 @@ Including contents of 'Chef(Since 1.20.1)'.
 
 # Examples - Butchercraft - Grinder
 
+Each recipes are require different tips. (e.g. Grinder, Extruder)
+Need to place grinder with required tip attachmented on recipe.
+
 ![image](https://github.com/user-attachments/assets/1fcd085e-0c51-42f3-931d-5237842e5286)
 
 ![image](https://github.com/user-attachments/assets/78800c4f-56f5-4d7c-9381-f7e7ff88f418)
