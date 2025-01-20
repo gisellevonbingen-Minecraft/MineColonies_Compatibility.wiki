@@ -1,6 +1,6 @@
 # Overview
 
-Carpenter can craft items using [Let's Do] Meadow's Woodcutter.
+Carpenter can craft items using [Let's Do] Meadow's Woodcutter.<br>
 Is in 1.19.2 or (This Mod <= 1.20.1-2.55 with Meadow <= 1.3.19)
 
 # Teach Recipes
