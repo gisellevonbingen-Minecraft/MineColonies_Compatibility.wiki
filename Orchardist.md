@@ -19,12 +19,11 @@ Harvests fruits near Hut.
 |8|Cyclic|Apple Sprouts|
 |9|Farmer's Delight|Mushroom Colonies, Rice|
 |10|[Let's Do] Vinery|Apple Leaves, Cherry Leaves<br>Grapes|
-|11|Oreberries Replanted|Oreberries|
-|12|Pam's HarvestCraft 2|Fruits, Log Fruits|
-|13|Neapolitan|Adzukim, Mint|
-|14|Oreberries|Berries|
-|15|Regions Unexplored|Apple Oak Leaves, Salmonberry|
-|16|The Undergarden|Blisterberry, Underbean|
+|11|Pam's HarvestCraft 2|Fruits, Log Fruits|
+|12|Neapolitan|Adzukim, Mint|
+|13|Oreberries Replanted|Oreberries|
+|14|Regions Unexplored|Apple Oak Leaves, Salmonberry|
+|15|The Undergarden|Blisterberry, Underbean|
 
 # Notes
 
