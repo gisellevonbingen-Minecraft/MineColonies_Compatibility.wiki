@@ -10,9 +10,9 @@ About 'bulletMode' config in server config.
 There a 3 options.
 |Number|Name|Description|
 |-:|-|-|
-|1|DONT_USE|Don't use bullet, only shot default bullet.|
-|2|CAN_USE|Use bullet if citizen have bullet, else shot default bullet.<br>This is default.|
-|3|ONLY_USE|Citizen must have bullet to shot.|
+|1|DONT_USE|Don't use bullet item, and only shots default bullet.|
+|2|CAN_USE|Use bullet item if citizen have bullet, else shots default bullet.<br>This is default.|
+|3|ONLY_USE|Citizen must have bullet item to shot.|
 
 When the option is 'DONT_USE' or 'CAN_USE', and citizen don't have bullet,<br>
 The gun will shots default bullet instead of original bullet of that gun mod.<br>
