@@ -11,10 +11,11 @@ Support other mod's crop, plant more smoothly.
 
 |Number|Mod Name|Crops/Blocks|
 |-:|-|-|
-|1|Delightful|Salmonberries|
-|2|Farmer's Delight|Tomato|
-|3|Immersive Engineering|Industrial Hemp|
-|4|Thermal Cultivation|Perennial Crops|
+|1|Atmospheric|Strawberry|
+|2|Delightful|Salmonberries|
+|3|Farmer's Delight|Tomato|
+|4|Immersive Engineering|Industrial Hemp|
+|5|Thermal Cultivation|Perennial Crops|
 
 
 # Farmlands
