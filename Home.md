@@ -8,7 +8,7 @@ Check out sidebar -->
 |-:|-|-|
 |1|Applied Energistics 2|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
 |2|Ars Nouveau|[Orchardist](Orchardist)|
-|3|Atmospheric|[Orchardist](Orchardist)|
+|3|Atmospheric|[Farmer ‐ Plants](Farmer#plants)<br>[Orchardist](Orchardist)|
 |4|Blue Skies|[Orchardist](Orchardist)|
 |5|Butchercraft|[Animal Herders](Animal-Herders)<br>[Butcher](Butcher)<br>[Assistant Cook(Chef)](Assistant-Cook)|
 |6|Butcher's Delight<br>Butcher's Delight Foods|[Animal Herders](Animal-Herders)<br>[Butcher](Butcher)|
