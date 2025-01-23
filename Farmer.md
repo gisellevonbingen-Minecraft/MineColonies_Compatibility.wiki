@@ -9,11 +9,12 @@ Support other mod's crop, plant more smoothly.
 
 ## Supported Mods
 
-|Mod Name|Crops/Blocks|
-|-|-|
-|Farmer's Delight|Tomato|
-|Immersive Engineering|Industrial Hemp|
-|Thermal Cultivation|Perennial Crops|
+|Number|Mod Name|Crops/Blocks|
+|-:|-|-|
+|1|Delightful|Salmonberries|
+|2|Farmer's Delight|Tomato|
+|3|Immersive Engineering|Industrial Hemp|
+|4|Thermal Cultivation|Perennial Crops|
 
 
 # Farmlands
