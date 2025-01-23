@@ -14,7 +14,7 @@ There a 3 options.
 |2|CAN_USE|Use bullet item if citizen have bullet, else shots default bullet.<br>This is default.|
 |3|ONLY_USE|Citizen must have bullet item to shot.|
 
-When the option is 'DONT_USE' or 'CAN_USE', and citizen don't have bullet,<br>
+When the option is 'DONT_USE' or 'CAN_USE', and citizen don't have bullet item,<br>
 The gun will shots default bullet instead of original bullet of that gun mod.<br>
 
 Only default bullet increases damage by citizen stats.<br>
