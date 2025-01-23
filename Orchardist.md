@@ -2,7 +2,7 @@
 
 Orchardist is new Job added by this mod.<br>
 Can hire from Forester's Hut. (Can hire Forester at same time.)<br>
-Uses a tool type `Shear` and `Axe`.<br>
+Uses tool types `Shears` and `Axe`.<br>
 Harvests fruits near Hut.
 
 # Supported Mods
