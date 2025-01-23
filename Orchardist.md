@@ -12,7 +12,7 @@ Harvests fruits near Hut.
 |1|Minecraft|Sweet Berries, Cocoa Beans<br>[Glow Berries](#Minecraft---Glow-Berries)|
 |2|The Aether|Blue Berry|
 |3|Ars Nouveau|Sourceberry|
-|4|Atmospheric|Dragon Fruit, Passion Fruit, Aloe<br>Barrel Cactus, Vanilla Pods<br>[Yucca Bundle from Yucca Branch](Atmospheric---Yucca-Bundle)|
+|4|Atmospheric|Dragon Fruit, Passion Fruit, Aloe<br>Barrel Cactus, Vanilla Pods<br>[Yucca Bundle from Yucca Branch](#Atmospheric---Yucca-Bundle)|
 |5|Blue Skies|Brewberries|
 |6|Cobblemon|Fruits|
 |7|Croptopia|Fruits|
