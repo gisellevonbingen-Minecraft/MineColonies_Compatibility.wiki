@@ -9,19 +9,22 @@ Harvests fruits near Hut.
 
 |Number|Mod Name|Fruits/Blocks|
 |-:|-|-| 
-|1|Minecraft|Sweet Berries<br>[Glow Berries](#Glow-Berries)<br>Cocoa Beans|
+|1|Minecraft|Sweet Berries, Cocoa Beans<br>[Glow Berries](#Glow-Berries)|
 |2|The Aether|Blue Berry|
 |3|Ars Nouveau|Sourceberry|
-|4|Blue Skies|Brewberries|
-|5|Cobblemon|Fruits|
-|6|Croptopia|Fruits|
-|7|Cyclic|Apple Sprouts|
-|8|Farmer's Delight|Mushroom Colonies<br>Rice|
-|9|[Let's Do] Vinery|Apple Leaves<br>Cherry Leaves<br>Grapes|
-|10|Oreberries Replanted|Oreberries|
-|11|Pam's HarvestCraft 2|Fruits<br>Log Fruits|
-|12|Regions Unexplored|Apple Oak Leaves<br>Salmonberry|
-|13|The Undergarden|Blisterberry<br>Underbean|
+|4|Atmospheric|Dragon Fruit, Passion Fruit, Aloe<br>Barrel Cactus, Vanilla Pods<br>Yucca Bundle from Yucca Branch|
+|5|Blue Skies|Brewberries|
+|6|Cobblemon|Fruits|
+|7|Croptopia|Fruits|
+|8|Cyclic|Apple Sprouts|
+|9|Farmer's Delight|Mushroom Colonies, Rice|
+|10|[Let's Do] Vinery|Apple Leaves, Cherry Leaves<br>Grapes|
+|11|Oreberries Replanted|Oreberries|
+|12|Pam's HarvestCraft 2|Fruits, Log Fruits|
+|13|Neapolitan|Adzukim, Mint|
+|14|Oreberries|Berries|
+|15|Regions Unexplored|Apple Oak Leaves, Salmonberry|
+|16|The Undergarden|Blisterberry, Underbean|
 
 # Notes
 
