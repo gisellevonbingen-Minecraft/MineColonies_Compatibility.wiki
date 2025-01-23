@@ -25,13 +25,14 @@ Check out sidebar -->
 |17|[Let's Do] Vinery|[Orchardist](Orchardist)|
 |18|JEI|[Convenience](Other%20Compatibility#jei)|
 |19|Neapolitan|[Orchardist](Orchardist)|
-|20|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
-|21|Oreberries Replanted|[Orchardist](Orchardist)|
-|22|Polymorph|[Convenience](Other%20Compatibility#polymorph)|
-|23|Refined Storage|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
-|24|Regions Unexplored|[Orchardist](Orchardist)|
-|25|Reliquary Reincarnations|[Gunner](Gunner)|
-|26|The Aether|[Orchardist](Orchardist)|
-|27|The Undergarden|[Orchardist](Orchardist)|
-|28|Simple Storage Network|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
-|29|Thermal Cultivation|[Farmer ‐ Plants](Farmer#plants)|
+|20|Nether's Delight|[Orchardist](Orchardist)|
+|21|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
+|22|Oreberries Replanted|[Orchardist](Orchardist)|
+|23|Polymorph|[Convenience](Other%20Compatibility#polymorph)|
+|24|Refined Storage|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
+|25|Regions Unexplored|[Orchardist](Orchardist)|
+|26|Reliquary Reincarnations|[Gunner](Gunner)|
+|27|The Aether|[Orchardist](Orchardist)|
+|28|The Undergarden|[Orchardist](Orchardist)|
+|29|Simple Storage Network|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
+|30|Thermal Cultivation|[Farmer ‐ Plants](Farmer#plants)|
