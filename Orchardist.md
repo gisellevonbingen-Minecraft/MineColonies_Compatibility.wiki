@@ -9,10 +9,10 @@ Harvests fruits near Hut.
 
 |Number|Mod Name|Fruits/Blocks|
 |-:|-|-| 
-|1|Minecraft|Sweet Berries, Cocoa Beans<br>[Glow Berries](#Glow-Berries)|
+|1|Minecraft|Sweet Berries, Cocoa Beans<br>[Glow Berries](#Minecraft---Glow-Berries)|
 |2|The Aether|Blue Berry|
 |3|Ars Nouveau|Sourceberry|
-|4|Atmospheric|Dragon Fruit, Passion Fruit, Aloe<br>Barrel Cactus, Vanilla Pods<br>Yucca Bundle from Yucca Branch|
+|4|Atmospheric|Dragon Fruit, Passion Fruit, Aloe<br>Barrel Cactus, Vanilla Pods<br>[Yucca Bundle from Yucca Branch](Atmospheric---Yucca-Bundle)|
 |5|Blue Skies|Brewberries|
 |6|Cobblemon|Fruits|
 |7|Croptopia|Fruits|
@@ -28,7 +28,7 @@ Harvests fruits near Hut.
 
 # Notes
 
-## Glow Berries
+## Minecraft - Glow Berries
 
 For keep harvest glow berries, need place any block under from 2 heights cave vines.<br>
 Then orchardist will cut below vine, and vine will grow and get chance to got berries.<br>
@@ -36,3 +36,4 @@ Example<br>
 
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/391ea89b-8c9c-49ec-b31f-dd30a16ae501)
 
+## Atmospheric - Yucca Bundle
