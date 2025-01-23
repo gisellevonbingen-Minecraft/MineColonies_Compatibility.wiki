@@ -2,7 +2,25 @@
 
 Gunner is new Job added by this mod.<br>
 Can hire from Guard Tower.<br>
-Uses a new tool type 'Gun'.
+Uses a new tool type `Gun`.
+
+# Bullet Mode Config
+
+About 'bulletMode' config in server config.
+There a 3 options.
+|Number|Name|Description|
+|-:|-|-|
+|1|DONT_USE|Don't use bullet, only shot default bullet.|
+|2|CAN_USE|Use bullet if citizen have bullet, else shot default bullet.<br>This is default.|
+|3|ONLY_USE|Citizen must have bullet to shot.|
+
+When the option is 'DONT_USE' and 'CAN_USE', and citizen don't have bullet,<br>
+The gun will shots default bullet instead of original bullet of that gun mod.<br>
+
+Only default bullet increases damage by citizen stats.<br>
+If citizen have bullet item, the bullets are does not affected citizen stat.<br>
+Use the options that suit your taste.
+
 
 # Supported Mods
 
