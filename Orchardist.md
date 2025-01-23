@@ -37,3 +37,7 @@ Example<br>
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/391ea89b-8c9c-49ec-b31f-dd30a16ae501)
 
 ## Atmospheric - Yucca Bundle
+
+Orchardist only harvest Yucca Bundle what grown from Yucca Branch.
+
+![image](https://github.com/user-attachments/assets/44d4904f-6346-46a2-a4d1-96137040b72c)
