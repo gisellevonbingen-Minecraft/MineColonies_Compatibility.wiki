@@ -23,7 +23,7 @@ Check out sidebar -->
 |15|[Let's Do] Candlelight|[Assistant Cook(Chef)](Assistant-Cook)|
 |16|[Let's Do] Meadow|[Assistant Cook(Chef)](Assistant-Cook)<br>[Carpenter](Carpenter-‐-%5BLet's-Do%5D-Meadow)|
 |17|[Let's Do] Vinery|[Orchardist](Orchardist)|
-|18|Just Enough Items (JEI)|[Convenience](Other%20Compatibility#jei)|
+|18|Just Enough Items (JEI)|[Convenience](Other%20Compatibility#just-enough-items-jei)|
 |19|Neapolitan|[Orchardist](Orchardist)|
 |20|Nether's Delight|[Orchardist](Orchardist)|
 |21|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
