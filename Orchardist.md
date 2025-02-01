@@ -20,7 +20,7 @@ Harvests fruits near Hut.
 |9|[Let's Do] Vinery|Apple Leaves, Cherry Leaves<br>Grapes|
 |10|Pam's HarvestCraft 2|Fruits, Log Fruits|
 |11|Neapolitan|Adzukim, Mint|
-|12|Nether's Delight|Fungus Colonies|
+|12|Nether's Delight|Fungus Colonies, Propelpearl|
 |13|Oreberries Replanted|Oreberries|
 |14|Regions Unexplored|Apple Oak Leaves, Salmonberry|
 |15|The Aether|Blue Berry|
