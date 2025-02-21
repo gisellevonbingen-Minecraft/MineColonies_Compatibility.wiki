@@ -17,14 +17,9 @@ Disable MineColonies's recipes or Don't teach that recipes from this.<br>
 ![image](https://github.com/user-attachments/assets/412952d8-e497-4c0b-9797-e28c0e6f7c0a)
 
 # Teach Smithing Template Crafting Recipes (Since 1.20.1)
+![image](https://github.com/user-attachments/assets/f8bc17cd-86fe-414f-becb-3255b0aea3e8)
 
-Blacksmith needs 2 Smithing Templates and return 1 after crafting.<br>
-This is for prevent use Smithig Template without copy it.<br>
-So teaching Smithing Template Crafting Recipes is necessary.<br>
-
-![image](https://github.com/user-attachments/assets/0901c5bd-611d-4de1-9055-d36984f51737)
-
-![image](https://github.com/user-attachments/assets/9b06b72d-237b-4354-b56e-5d18b6634a0f)
+![image](https://github.com/user-attachments/assets/7634b6e7-012b-41d7-be34-7084409b560a)
 
 If recipe is identified as copying smithing template recipe, remove items same with result in the ingredients.<br>
 Then when colonist craft that, need to exist that same smithing template in 'Template Inventory' as much removed count.<br>
