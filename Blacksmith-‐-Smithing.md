@@ -8,9 +8,13 @@ Also can craft Smiting Templates. (since 1.20.1)<br>
 Minecraft netherite equipment recipes are can be conflict with MineColonies's recipes.<br>
 Disable MineColonies's recipes or Don't teach that recipes from this.<br>
 
-![image](https://github.com/user-attachments/assets/2d49e98a-a82c-4281-ac77-93cac694feb0)
+* 1.19.2
 
-![image](https://github.com/user-attachments/assets/2a91959e-f469-4f54-9c2f-3ee890ce896b)
+![image](https://github.com/user-attachments/assets/90657093-d743-47d2-b063-a0933f179969)
+
+* 1.20.1
+
+![image](https://github.com/user-attachments/assets/412952d8-e497-4c0b-9797-e28c0e6f7c0a)
 
 # Teach Smithing Template Crafting Recipes (Since 1.20.1)
 
@@ -28,5 +32,5 @@ Then when colonist craft that, need to exist that same smithing template in 'Tem
 
 # Demo (1.20.1)
 
-https://github.com/user-attachments/assets/50ca17da-5aad-402a-92cd-42cdf554254d
+https://github.com/user-attachments/assets/ca9fa973-e74e-44f5-bf76-460847d63956
 
