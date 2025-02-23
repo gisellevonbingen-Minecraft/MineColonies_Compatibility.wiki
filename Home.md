@@ -17,7 +17,7 @@ Check out sidebar -->
 |9|Cyclic|[Orchardist](Orchardist)|
 |10|Delightful|[Farmer ‐ Plants](Farmer#plants)<br>[Animal Herders](Animal-Herders)|
 |11|ewewukek's Musket Mod|[Gunner](Gunner)|
-|12|Farmer's Delight|[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Farmer ‐ Plants](Farmer#plants)<br>[Orchardist](Orchardist)<br>[~~Farmer's Cook(Removed)~~](Farmer's-Cook)<br>Stonemason, Forester<br>[Animal Herders](Animal-Herders)<br>[Compost](Compost)|
+|12|Farmer's Delight|[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Farmer](Farmer)<br>[Orchardist](Orchardist)<br>[~~Farmer's Cook(Removed)~~](Farmer's-Cook)<br>Stonemason, Forester<br>[Animal Herders](Animal-Herders)<br>[Compost](Compost)|
 |13|Immersive Engineering|[Farmer ‐ Plants](Farmer#plants)<br>[Gunner](Gunner)|
 |14|[Let's Do] Bakery|[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)|
 |15|[Let's Do] Candlelight|[Assistant Cook(Chef)](Assistant-Cook)|
