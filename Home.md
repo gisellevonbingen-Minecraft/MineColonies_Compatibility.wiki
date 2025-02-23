@@ -25,7 +25,7 @@ Check out sidebar -->
 |17|[Let's Do] Vinery|[Orchardist](Orchardist)<br>[Compost](Compost)|
 |18|Just Enough Items (JEI)|[Convenience](Other%20Compatibility#just-enough-items-jei)|
 |19|Neapolitan|[Orchardist](Orchardist)|
-|20|Nether's Delight|[Orchardist](Orchardist)|
+|20|Nether's Delight|<[Farmer](Farmer)<br>[Orchardist](Orchardist)|
 |21|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
 |22|Oreberries Replanted|[Orchardist](Orchardist)|
 |23|Polymorph|[Convenience](Other%20Compatibility#polymorph)|
