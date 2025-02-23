@@ -35,3 +35,10 @@ Most farmland will be compatible.
 |The Aether|Aether Dirt|
 |The Undergarden|Deepsoil|
 |Regions Unexplored|Peat Dirt<br>Silt Dirt|
+
+# Extra Recipes
+
+|Number|Mod Name|Crops/Blocks|
+|-:|-|-|
+|1|Farmer's Delight|Organic Compost|
+|2|Nether's Delight|Soul Compost|
