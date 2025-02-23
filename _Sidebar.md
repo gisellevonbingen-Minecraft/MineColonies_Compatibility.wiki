@@ -29,4 +29,5 @@
 <h1>Others</h1>
 <ul>
 	<li><a href="Other Compatibility">Other Compatibilities</a>
+	<li><a href="Compost">Compost</a>
 </ul>
