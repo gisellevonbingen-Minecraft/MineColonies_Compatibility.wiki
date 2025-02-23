@@ -17,12 +17,12 @@ Check out sidebar -->
 |9|Cyclic|[Orchardist](Orchardist)|
 |10|Delightful|[Farmer ‐ Plants](Farmer#plants)<br>[Animal Herders](Animal-Herders)|
 |11|ewewukek's Musket Mod|[Gunner](Gunner)|
-|12|Farmer's Delight|[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Farmer ‐ Plants](Farmer#plants)<br>[Orchardist](Orchardist)<br>[~~Farmer's Cook(Removed)~~](Farmer's-Cook)<br>Stonemason, Forester<br>[Animal Herders](Animal-Herders)|
+|12|Farmer's Delight|[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Farmer ‐ Plants](Farmer#plants)<br>[Orchardist](Orchardist)<br>[~~Farmer's Cook(Removed)~~](Farmer's-Cook)<br>Stonemason, Forester<br>[Animal Herders](Animal-Herders)<br>[Compost](Compost)|
 |13|Immersive Engineering|[Farmer ‐ Plants](Farmer#plants)<br>[Gunner](Gunner)|
 |14|[Let's Do] Bakery|[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)|
 |15|[Let's Do] Candlelight|[Assistant Cook(Chef)](Assistant-Cook)|
 |16|[Let's Do] Meadow|[Assistant Cook(Chef)](Assistant-Cook)<br>[Carpenter](Carpenter-‐-%5BLet's-Do%5D-Meadow)|
-|17|[Let's Do] Vinery|[Orchardist](Orchardist)|
+|17|[Let's Do] Vinery|[Orchardist](Orchardist)<br>[Compost](Compost)|
 |18|Just Enough Items (JEI)|[Convenience](Other%20Compatibility#just-enough-items-jei)|
 |19|Neapolitan|[Orchardist](Orchardist)|
 |20|Nether's Delight|[Orchardist](Orchardist)|
