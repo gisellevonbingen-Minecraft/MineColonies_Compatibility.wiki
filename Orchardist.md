@@ -9,7 +9,7 @@ Harvests fruits near Hut.
 
 |Number|Mod Name|Fruits/Blocks|
 |-:|-|-| 
-|1|Minecraft|Sweet Berries, Cocoa Beans<br>[Glow Berries](#Minecraft---Glow-Berries)|
+|1|Minecraft|Sweet Berries, Cocoa Beans<br>[Glow Berries](#Vine-Fruits)|
 |2|Ars Nouveau|Sourceberry|
 |3|Atmospheric|Dragon Fruit, Passion Fruit, Aloe<br>Barrel Cactus, Vanilla Pods<br>[Yucca Bundle from Yucca Branch](#Atmospheric---Yucca-Bundle)|
 |4|Blue Skies|Brewberries|
@@ -24,13 +24,13 @@ Harvests fruits near Hut.
 |13|Oreberries Replanted|Oreberries|
 |14|Regions Unexplored|Apple Oak Leaves, Salmonberry|
 |15|The Aether|Blue Berry|
-|16|The Undergarden|Blisterberry, Underbean|
+|16|The Undergarden|Blisterberry, Underbean, [Droopfruit](Vine-Fruits)|
 
 # Notes
 
-## Minecraft - Glow Berries
+## Vine Fruits
 
-For keep harvest glow berries, need place any block under from 2 heights cave vines.<br>
+For keep harvest fruit from vines(e.g. Glow Berries, Droopfruit), need place any block under from 2 heights cave vines.<br>
 Then orchardist will cut below vine, and vine will grow and get chance to got berries.<br>
 Example<br>
 
