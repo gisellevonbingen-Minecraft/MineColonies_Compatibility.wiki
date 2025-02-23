@@ -24,7 +24,7 @@ Harvests fruits near Hut.
 |13|Oreberries Replanted|Oreberries|
 |14|Regions Unexplored|Apple Oak Leaves, Salmonberry|
 |15|The Aether|Blue Berry|
-|16|The Undergarden|Blisterberry, Underbean, [Droopfruit](Vine-Fruits)|
+|16|The Undergarden|Blisterberry, Underbean, [Droopfruit](#Vine-Fruits)|
 
 # Notes
 
