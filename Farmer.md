@@ -38,7 +38,7 @@ Most farmland will be compatible.
 
 # Extra Recipes
 
-|Number|Mod Name|Crops/Blocks|
+|Number|Mod Name|Output Item|
 |-:|-|-|
 |1|Farmer's Delight|Organic Compost|
 |2|Nether's Delight|Soul Compost|
