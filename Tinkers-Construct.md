@@ -10,7 +10,7 @@ Tinker's tool will have tier same with tool's harvest level.
 |-|-|
 |Axe|Hand Axe<br>Broad Axe|
 |Bow|Long Bow|
-|Crossbow|Crossbow<br>Warpick|
+|Crossbow|Crossbow<br>War Pick|
 |Hoe|Kama|
 |Pickaxe|Pickaxe<br>Sledge Hammer<br>Vein Hammer|
 |Shears|Kama|
