@@ -35,5 +35,5 @@ Check out sidebar -->
 |27|The Aether|[Orchardist](Orchardist)|
 |28|The Undergarden|[Orchardist](Orchardist)|
 |29|Simple Storage Network|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
-|30|Tinkers Construct|[Blacksmith ‐ TinkersConstruct](Blacksmith-‐-TinkersConstruct)|
+|30|Tinkers Construct|[Blacksmith ‐ Repair Item](Blacksmith-‐-Repair-Item)|
 |31|Thermal Cultivation|[Farmer ‐ Plants](Farmer#plants)|
