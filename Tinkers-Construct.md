@@ -1,3 +1,7 @@
+# Features
+
+[Blacksmith ‐ Repair Item](Blacksmith-‐-Repair-Item)
+
 # Tool Level Tweak
 
 Tinker's tool will have tier same with tool's harvest level.
