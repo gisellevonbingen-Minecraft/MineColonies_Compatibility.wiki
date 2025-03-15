@@ -8,14 +8,14 @@ This feature's ultimate goal is allows citizen request to craft items to network
 
 # Supported Mods
 
-|Number|Mod Name|Note|
-|-:|-|-|
-|1|[Refined Storage](#guide---refined-storage)|Done|
-|2|[Applied Energistics 2](#guide---applied-energistics-2)|Done|
-|3|[Simple Storage Network](#guide---simple-storage-network)|Done|
-|4|Mekanism - QIO|Planned|
-|5|Storage Drawers|Planned|
-|6|Functional Storage|Planned|
+|Number|Mod Name|Block Name|Note|
+|-:|-|-|-|
+|1|[Refined Storage](#guide---refined-storage)|-|Done|
+|2|[Applied Energistics 2](#guide---applied-energistics-2)|-|Done|
+|3|[Simple Storage Network](#guide---simple-storage-network)|-|Done|
+|4|Mekanism - QIO|-|Planned|
+|5|Storage Drawers|Controller Slave for Colonist|Done|
+|6|Functional Storage|1.19.2: Controller Extension for Colonist<br>1.20.1: Controller Access Point for Colonist|Done|
 
 # Steps
 
