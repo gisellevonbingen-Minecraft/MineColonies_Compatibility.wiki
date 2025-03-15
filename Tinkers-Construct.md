@@ -21,3 +21,50 @@ Tinker's tool will have tier same with tool's harvest level.
 |Shield|Shield<br>Battle Sign|
 |Shovel|Pickadze<br>Excavator|
 |Sword|Sword<br>Cleaver<br>Dagger|
+
+# Custom ToolType with Tinkers Construct
+
+Please see first: https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/wiki/Custom-ToolType
+
+Tinkers Construct's items level be define automatically by Tool's materials.<br>
+※ But Custom ToolType's defaultLevel and autoLevelType should be -1, none(or skip both).<br>
+And then tag Custom ToolType tags to Tinkers Construct items via KubeJS or DataPack.
+
+## Example
+
+### 1. Config
+1.19.2: `config/minecolonies_tweaks-common.toml`
+```toml
+[tools]
+	customTypes = ["{\"name\": \"plating_hammer\"}"]
+```
+1.20.1: `config/minecolonies_tweaks-custom_tools.json`
+```json
+[
+	{
+		"name": "plating_hammer"
+	}
+]
+
+```
+
+### 2. Give a Tag
+`kubejs/server_scripts/example.js`
+```js
+ServerEvents.tags("item", event => {
+	event.add("minecolonies_tweaks:custom_tools/plating_hammer", "tconstruct:sledge_hammer");
+});
+```
+OR<br>
+`data/minecolonies_tweaks/custom_tools/plating_hammer.json`
+```json
+{
+	"values": [
+		"tconstruct:sledge_hammer"
+	]
+}
+```
+
+## 3. Result
+
+![image](https://github.com/user-attachments/assets/4e5fb040-bf17-447d-88ce-893813bf7ae7)
