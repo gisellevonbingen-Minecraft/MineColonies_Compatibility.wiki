@@ -31,7 +31,7 @@ Tinkers Construct's items level be define automatically by Tool's materials.<br>
 And then tag Custom ToolType tags to Tinkers Construct items via KubeJS or DataPack.
 
 Do not chagne `defaultLevel` and `autoLevelType` even if you want add other items to that ToolType, <br>
-Please give Custom ToolType tags to that items via KubeJS or DataPack.
+Please give Custom ToolType tags to that items via KubeJS or DataPack.<br>
 https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/wiki/Tool-Level-Tags
 
 ## Example
