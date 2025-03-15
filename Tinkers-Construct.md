@@ -4,7 +4,7 @@
 
 # Tool Level Tweak
 
-Tinker's tool will have tier same with tool's harvest level.
+Tinkers Construct's items level be define automatically by Tool's materials.
 
 ![image](https://github.com/user-attachments/assets/99b56b76-570e-4951-a8f4-436b4b49ff63)
 
@@ -26,8 +26,7 @@ Tinker's tool will have tier same with tool's harvest level.
 
 Please see first: https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/wiki/Custom-ToolType
 
-Tinkers Construct's items level be define automatically by Tool's materials.<br>
-※ But Custom ToolType's `defaultLevel` and `autoLevelType` should be -1, none(or skip both).<br>
+Custom ToolType's `defaultLevel` and `autoLevelType` should be -1, none(or skip both).<br>
 And then tag Custom ToolType tags to Tinkers Construct items via KubeJS or DataPack.
 
 Do not chagne `defaultLevel` and `autoLevelType` even if you want add other items to that ToolType, <br>
