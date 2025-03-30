@@ -7,16 +7,17 @@ https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/tree/1.
 
 |Number|Mod Name|
 |-:|-|
-|1|Create|
-|2|Cultural Delights|
-|3|Delightful|
-|4|Farmer's Delight|
-|5|Farmer's Respite|
-|6|Large Meals|
-|7|More Delight|
-|8|Tinkers Construct|
-|9|Thermal Series|
-|10|Tinkers Delight|
-|11|Veggies Delight|
+|1|Corn Delight|
+|2|Create|
+|3|Cultural Delights|
+|4|Delightful|
+|5|Farmer's Delight|
+|6|Farmer's Respite|
+|7|Large Meals|
+|8|More Delight|
+|9|Tinkers Construct|
+|10|Thermal Series|
+|11|Tinkers Delight|
+|12|Veggies Delight|
 
 
