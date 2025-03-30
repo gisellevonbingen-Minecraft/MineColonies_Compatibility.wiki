@@ -22,6 +22,10 @@ Tinkers Construct's items level be define automatically by Tool's materials.
 |Shovel|Pickadze<br>Excavator|
 |Sword|Sword<br>Cleaver<br>Dagger|
 
+# Tinkers' Levelling Addon Supported
+
+When citizen uses tool, tool will gain xp and can level up.
+
 # Custom ToolType with Tinkers Construct
 
 Please see first: https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/wiki/Custom-ToolType
