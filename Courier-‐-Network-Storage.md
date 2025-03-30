@@ -10,7 +10,7 @@ This feature's ultimate goal is allows citizen request to craft items to network
 
 |Number|Mod Name|Block Name|Note|
 |-:|-|-|-|
-|1|-|Common Network Stoarge|Supportes chests and item handler blocks.<br>e.g.) Iron Chests, Tom's Simple Storage Mod, etc.|
+|1|-|[Common Network Stoarge](#guide---common-network-storage)|Supportes chests and item handler blocks.<br>e.g.) Iron Chests, Tom's Simple Storage Mod, etc.|
 |2|[Refined Storage](#guide---refined-storage)|Grid for Colonist|Done|
 |3|[Applied Energistics 2](#guide---applied-energistics-2)|ME Terminal for Colonist|Done|
 |4|[Simple Storage Network](#guide---simple-storage-network)|Storage Inventory for Colonist|Done|
@@ -24,6 +24,8 @@ This feature's ultimate goal is allows citizen request to craft items to network
 2. Open 'Network Storage' tab in Warehouse building.
 3. Click 'Refresh' button.
 4. Is is success if showing placed block at list.
+
+# Guide - Common Network Storage
 
 # Guide - Refined Storage
 
