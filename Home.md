@@ -40,5 +40,5 @@ Check out sidebar -->
 |32|Simple Storage Network|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
 |33|Storage Drawers|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
 |34|Tinkers Construct|[Blacksmith ‐ Repair Item](Blacksmith-‐-Repair-Item)<br>[Tinkers Construct](Tinkers-Construct)|
-|35|Tinkers' Levelling Addon|Tool will gain xp when citizen uses too.|
+|35|Tinkers' Levelling Addon|Tool will gain xp when citizen uses it.|
 |36|Thermal Cultivation|[Farmer ‐ Plants](Farmer#plants)|
