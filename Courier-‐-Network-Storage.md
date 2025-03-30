@@ -10,13 +10,13 @@ This feature's ultimate goal is allows citizen request to craft items to network
 
 |Number|Mod Name|Block Name|Note|
 |-:|-|-|-|
+|1|-|Common Network Stoarge|Supportes chests and item handler blocks.<br>e.g.) Iron Chests, Tom's Simple Storage Mod, etc.|
 |1|[Refined Storage](#guide---refined-storage)|Grid for Colonist|Done|
 |2|[Applied Energistics 2](#guide---applied-energistics-2)|ME Terminal for Colonist|Done|
 |3|[Simple Storage Network](#guide---simple-storage-network)|Storage Inventory for Colonist|Done|
 |4|Storage Drawers|Controller Slave for Colonist|Done|
 |5|Functional Storage|1.19.2: Controller Extension for Colonist<br>1.20.1: Controller Access Point for Colonist|Done|
 |6|Mekanism - QIO|-|Planned|
-|7|Tom's Simple Storage Mod|-|Planned|
 
 # Steps
 
