@@ -9,7 +9,7 @@ Harvests fruits near Hut.
 
 |Number|Mod Name|Fruits/Blocks|
 |-:|-|-| 
-|1|Minecraft|Sweet Berries, Cocoa Beans<br>[Glow Berries](#Vine-Fruits)|
+|1|Minecraft|Sweet Berries, Cocoa Beans<br>[Glow Berries](#Vine-Fruits), Nether Wart|
 |2|Ars Nouveau|Sourceberry|
 |3|Atmospheric|Dragon Fruit, Passion Fruit, Aloe<br>Barrel Cactus, Vanilla Pods<br>[Yucca Bundle from Yucca Branch](#Atmospheric---Yucca-Bundle)|
 |4|Blue Skies|Brewberries|
