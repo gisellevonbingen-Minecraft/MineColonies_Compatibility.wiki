@@ -27,10 +27,16 @@ This feature's ultimate goal is allows citizen request to craft items to network
 
 # Guide - Common Network Storage
 
+`Common Network Storage` is supports universial chests and item handler blocks.<br>
+Like `Iron Chests` and 'Tom's Simple Storage Mod`, etc.<br>
+This block will links Warehouse with blocks around of self.
+
+https://github.com/user-attachments/assets/6d7c7ad0-695a-40be-9e4e-d86cf1fef38e
+
 # Guide - Refined Storage
 
 Colony master should have permissions for access network.<br>
-The link block name was changed to 'Grid for Colonist'.
+The link block name was changed to 'Grid for Colonist'.<br>
 
 https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/ed70ef7b-c6ab-47f9-9145-ff672f6f6fa8
 
