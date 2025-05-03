@@ -14,18 +14,19 @@ Harvests fruits near Hut.
 |3|Atmospheric|Dragon Fruit, Passion Fruit, Aloe<br>Barrel Cactus, Vanilla Pods<br>[Yucca Bundle from Yucca Branch](#Atmospheric---Yucca-Bundle)|
 |4|Blue Skies|Brewberries|
 |5|Cobblemon|Fruits|
-|6|Croptopia|Fruits|
-|7|Cyclic|Apple Sprouts|
-|8|Farmer's Delight|Mushroom Colonies, Rice|
-|9|Fruitful Fun|Fruits|
-|10|[Let's Do] Vinery|Apple Leaves, Cherry Leaves<br>Grapes|
-|11|Pam's HarvestCraft 2|Fruits, Log Fruits|
-|12|Neapolitan|Adzukim, Mint|
-|13|Nether's Delight|Fungus Colonies, Propelpearl|
-|14|Oreberries Replanted|Oreberries|
-|15|Regions Unexplored|Apple Oak Leaves, Salmonberry|
-|16|The Aether|Blue Berry|
-|17|The Undergarden|Blisterberry, Underbean, [Droopfruit](#Vine-Fruits)|
+|6|Collector's Reap|Lime, Pomegranate, Portobello Mushroom|
+|7|Croptopia|Fruits|
+|8|Cyclic|Apple Sprouts|
+|9|Farmer's Delight|Mushroom Colonies, Rice|
+|10|Fruitful Fun|Fruits|
+|11|[Let's Do] Vinery|Apple Leaves, Cherry Leaves<br>Grapes|
+|12|Pam's HarvestCraft 2|Fruits, Log Fruits|
+|13|Neapolitan|Adzukim, Mint|
+|14|Nether's Delight|Fungus Colonies, Propelpearl|
+|15|Oreberries Replanted|Oreberries|
+|16|Regions Unexplored|Apple Oak Leaves, Salmonberry|
+|17|The Aether|Blue Berry|
+|18|The Undergarden|Blisterberry, Underbean, [Droopfruit](#Vine-Fruits)|
 
 # Notes
 
