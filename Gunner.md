@@ -21,12 +21,12 @@ Only default bullet increases damage by citizen stats.<br>
 If citizen have bullet item, the bullets are does not affected citizen stat.<br>
 Use the options that suit your taste.
 
-For a few reasons, some mods are ignore config and work as `ONLY_USE`.
-
 
 # Supported Mods
 
-|Number|Mod Name|Item|Ignore Config and<br>work as `ONLY_USE`|Description
+\* For a few reasons, some mods are ignore config and work as `ONLY_USE`.
+
+|Number|Mod Name|Item|Ignore Config*|Description
 |-:|-|-|-|-|
 |1|ewewukek's Musket Mod|Flintlock Pistol<br>Musket<br>Musket with bayonet|X|Reload refore every shots<br>In Musket with bayonet, colonist can melee attack.|
 |2|Immersive Engineering|Revolver|X|Reload after every shots 8 bullets.<br>Can use all of Cartridges.<br>Supports upgrades like Bayonet, Precision Scope, etc.|
