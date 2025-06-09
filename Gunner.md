@@ -21,6 +21,8 @@ Only default bullet increases damage by citizen stats.<br>
 If citizen have bullet item, the bullets are does not affected citizen stat.<br>
 Use the options that suit your taste.
 
+For a few reasons, some mods are only supported `ONLY_USE`.
+
 
 # Supported Mods
 
