@@ -14,17 +14,25 @@
 
 
 <h1>Tweak Jobs</h1>
+<h2>Guard</h2>
+<ul>
+	<li><a href="Archer-‐-Crossbow">Archer ‐ Crossbow</a>
+	<li><a href="Knight-‐-Axe">Knight ‐ Axe</a>
+</ul>
+<h2>Blacksmith</h2>
+<ul>
+	<li><a href="Blacksmith-‐-Smithing">Smithing</a>
+	<li><a href="Blacksmith-‐-Repair-Item">Repair Item</a>
+	<li><a href="Blacksmith-‐-Timeless-and-Classics-Zero">Timeless and Classics Zero</a>
+</ul>
+<h2>Other Jobs</h2>
 <ul>
 	<li><a href="Animal-Herders">Animal Herders</a>
-	<li><a href="Archer-‐-Crossbow">Archer ‐ Crossbow</a>
 	<li><a href="Assistant-Cook">Assistant Cook</a>
 	<li><a href="Baker-‐-%5BLet's-Do%5D-Bakery">Baker - [Let's Do] Bakery</a>
-	<li><a href="Blacksmith-‐-Smithing">Blacksmith ‐ Smithing</a>
-	<li><a href="Blacksmith-‐-Repair-Item">Blacksmith ‐ Repair Item</a>
 	<li><a href="Carpenter-‐-%5BLet's-Do%5D-Meadow">Carpenter ‐ [Let's Do] Meadow</a>
         <li><a href="Courier-‐-Network-Storage">Courier - Network Storage</a>
 	<li><a href="Farmer">Farmer</a>
-	<li><a href="Knight-‐-Axe">Knight ‐ Axe</a>
 </ul>
 
 <h1>Others</h1>
