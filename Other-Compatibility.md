@@ -3,6 +3,12 @@
 Support Polymorph button in 'Teach Recipe' window.<br>
 Also improve convenient JEI transfer button.
 
+# Jade
+
+1. Show requested items on Postbox.
+2. Show whether about pickup requested.
+3. Show growth of MineColonies crops.
+
 # Just Enough Items (JEI)
 
 Added 'Research' category in JEI.
