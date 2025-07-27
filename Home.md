@@ -23,24 +23,25 @@ Check out sidebar -->
 |15|Fruitful Fun|[Orchardist](Orchardist)|
 |16|Functional Storage|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
 |17|Immersive Engineering|[Farmer ‐ Plants](Farmer#plants)<br>[Gunner](Gunner)|
-|18|[Let's Do] Bakery|[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)|
-|19|[Let's Do] Candlelight|[Assistant Cook(Chef)](Assistant-Cook)|
-|20|[Let's Do] Meadow|[Assistant Cook(Chef)](Assistant-Cook)<br>[Carpenter](Carpenter-‐-%5BLet's-Do%5D-Meadow)|
-|21|[Let's Do] Vinery|[Orchardist](Orchardist)<br>[Compost](Compost)|
-|22|Just Enough Items (JEI)|[Convenience](Other%20Compatibility#just-enough-items-jei)|
-|23|Neapolitan|[Orchardist](Orchardist)|
-|24|Nether's Delight|[Farmer](Farmer#extra-recipes)<br>[Orchardist](Orchardist)|
-|25|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
-|26|Oreberries Replanted|[Orchardist](Orchardist)|
-|27|Polymorph|[Convenience](Other%20Compatibility#polymorph)|
-|28|Refined Storage|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
-|29|Regions Unexplored|[Orchardist](Orchardist)|
-|30|Reliquary Reincarnations|[Gunner](Gunner)|
-|31|The Aether|[Orchardist](Orchardist)|
-|32|The Undergarden|[Orchardist](Orchardist)|
-|33|Simple Storage Network|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
-|34|Storage Drawers|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
-|35|Timeless and Classics Zero|[Gunner](Gunner)<br>[Blacksmith - Timeless and Classics Zero](Blacksmith-‐-Timeless-and-Classics-Zero)|
-|36|Tinkers Construct|[Blacksmith ‐ Repair Item](Blacksmith-‐-Repair-Item)<br>[Tinkers Construct](Tinkers-Construct)|
-|37|Tinkers' Levelling Addon|Tool will gain xp when citizen uses it.|
-|38|Thermal Cultivation|[Farmer ‐ Plants](Farmer#plants)|
+[18]Jade|[Jade](Jade)|
+|19|[Let's Do] Bakery|[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)|
+|20|[Let's Do] Candlelight|[Assistant Cook(Chef)](Assistant-Cook)|
+|21|[Let's Do] Meadow|[Assistant Cook(Chef)](Assistant-Cook)<br>[Carpenter](Carpenter-‐-%5BLet's-Do%5D-Meadow)|
+|22|[Let's Do] Vinery|[Orchardist](Orchardist)<br>[Compost](Compost)|
+|23|Just Enough Items (JEI)|[Convenience](Other%20Compatibility#just-enough-items-jei)|
+|24|Neapolitan|[Orchardist](Orchardist)|
+|25|Nether's Delight|[Farmer](Farmer#extra-recipes)<br>[Orchardist](Orchardist)|
+|26|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
+|27|Oreberries Replanted|[Orchardist](Orchardist)|
+|28|Polymorph|[Convenience](Other%20Compatibility#polymorph)|
+|29|Refined Storage|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
+|30|Regions Unexplored|[Orchardist](Orchardist)|
+|31|Reliquary Reincarnations|[Gunner](Gunner)|
+|32|The Aether|[Orchardist](Orchardist)|
+|33|The Undergarden|[Orchardist](Orchardist)|
+|34|Simple Storage Network|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
+|35|Storage Drawers|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
+|36|Timeless and Classics Zero|[Gunner](Gunner)<br>[Blacksmith - Timeless and Classics Zero](Blacksmith-‐-Timeless-and-Classics-Zero)|
+|37|Tinkers Construct|[Blacksmith ‐ Repair Item](Blacksmith-‐-Repair-Item)<br>[Tinkers Construct](Tinkers-Construct)|
+|38|Tinkers' Levelling Addon|Tool will gain xp when citizen uses it.|
+|39|Thermal Cultivation|[Farmer ‐ Plants](Farmer#plants)|
