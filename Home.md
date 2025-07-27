@@ -24,12 +24,12 @@ Check out sidebar -->
 |16|Functional Storage|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
 |17|Immersive Engineering|[Farmer ‐ Plants](Farmer#plants)<br>[Gunner](Gunner)|
 |18|Jade|[Convenience](Other%20Compatibility#jade)|
-|19|[Let's Do] Bakery|[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)|
-|20|[Let's Do] Candlelight|[Assistant Cook(Chef)](Assistant-Cook)|
-|21|[Let's Do] Meadow|[Assistant Cook(Chef)](Assistant-Cook)<br>[Carpenter](Carpenter-‐-%5BLet's-Do%5D-Meadow)|
-|22|[Let's Do] Vinery|[Orchardist](Orchardist)<br>[Compost](Compost)|
-|23|Just Enough Items (JEI)|[Convenience](Other%20Compatibility#just-enough-items-jei)|
-|24|Neapolitan|[Orchardist](Orchardist)|
+|19|Just Enough Items (JEI)|[Convenience](Other%20Compatibility#just-enough-items-jei)|
+|20|Neapolitan|[Orchardist](Orchardist)|
+|21|[Let's Do] Bakery|[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)|
+|22|[Let's Do] Candlelight|[Assistant Cook(Chef)](Assistant-Cook)|
+|23|[Let's Do] Meadow|[Assistant Cook(Chef)](Assistant-Cook)<br>[Carpenter](Carpenter-‐-%5BLet's-Do%5D-Meadow)|
+|24|[Let's Do] Vinery|[Orchardist](Orchardist)<br>[Compost](Compost)|
 |25|Nether's Delight|[Farmer](Farmer#extra-recipes)<br>[Orchardist](Orchardist)|
 |26|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
 |27|Oreberries Replanted|[Orchardist](Orchardist)|
