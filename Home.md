@@ -23,7 +23,7 @@ Check out sidebar -->
 |15|Fruitful Fun|[Orchardist](Orchardist)|
 |16|Functional Storage|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
 |17|Immersive Engineering|[Farmer ‐ Plants](Farmer#plants)<br>[Gunner](Gunner)|
-[18]Jade|[Jade](Jade)|
+|18|Jade|[Jade](Jade)|
 |19|[Let's Do] Bakery|[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)|
 |20|[Let's Do] Candlelight|[Assistant Cook(Chef)](Assistant-Cook)|
 |21|[Let's Do] Meadow|[Assistant Cook(Chef)](Assistant-Cook)<br>[Carpenter](Carpenter-‐-%5BLet's-Do%5D-Meadow)|
