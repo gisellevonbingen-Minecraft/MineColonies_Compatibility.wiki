@@ -34,6 +34,7 @@
 	<li><a href="Carpenter-‐-%5BLet's-Do%5D-Meadow">Carpenter ‐ [Let's Do] Meadow</a></li>
         <li><a href="Courier-‐-Network-Storage">Courier - Network Storage</a></li>
 	<li><a href="Farmer">Farmer</a></li>
+	<li><a href="Stonemason-‐-Stonecutter">Stonemason - Stonecutter</a></li>
 </ul>
 
 </ul>
