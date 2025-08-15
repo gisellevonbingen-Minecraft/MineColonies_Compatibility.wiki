@@ -6,5 +6,6 @@ Plant grower blocks are can be grow MineColonies crops.
 
 |Number|Mod Name|Block|
 |-:|-|-|
-|1|Immersive Engineering|Cloche|
-|2|Thermal Expansion|Insolator|
+|1|Botany Pots|Potany Pot|
+|2|Immersive Engineering|Cloche|
+|3|Thermal Expansion|Insolator|
