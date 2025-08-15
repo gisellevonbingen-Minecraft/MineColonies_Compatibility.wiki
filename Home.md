@@ -23,7 +23,7 @@ Check out sidebar -->
 |15|Farmer's Delight|[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Farmer](Farmer)<br>[Orchardist](Orchardist)<br>[~~Farmer's Cook(Removed)~~](Farmer's-Cook)<br>Stonemason, Forester<br>[Animal Herders](Animal-Herders)<br>[Compost](Compost)|
 |16|Fruitful Fun|[Orchardist](Orchardist)|
 |17|Functional Storage|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
-|18|Immersive Engineering|[Farmer ‐ Plants](Farmer#plants)<br>[Gunner](Gunner)|
+|18|Immersive Engineering|[Farmer ‐ Plants](Farmer#plants)<br>[Gunner](Gunner)<br>Cloche can grow MineColonies crops.<br>And compost can be used as Fertilizer.|
 |19|Jade|[Convenience](Other%20Compatibility#jade)|
 |20|Just Enough Items (JEI)|[Convenience](Other%20Compatibility#just-enough-items-jei)|
 |21|Neapolitan|[Orchardist](Orchardist)|
@@ -45,4 +45,4 @@ Check out sidebar -->
 |37|Timeless and Classics Zero|[Gunner](Gunner)<br>[Blacksmith - Timeless and Classics Zero](Blacksmith-‐-Timeless-and-Classics-Zero)|
 |38|Tinkers Construct|[Blacksmith ‐ Repair Item](Blacksmith-‐-Repair-Item)<br>[Tinkers Construct](Tinkers-Construct)|
 |39|Tinkers' Levelling Addon|Tool will gain xp when citizen uses it.|
-|40|Thermal Cultivation|[Farmer ‐ Plants](Farmer#plants)|
+|40|Thermal Series|[Farmer ‐ Plants](Farmer#plants)<br>Insolator can grow MineColonies crops.<br>And compost can be used as Fertilizer.|
