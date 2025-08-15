@@ -11,7 +11,7 @@ Check out sidebar -->
 |3|Ars Nouveau|[Orchardist](Orchardist)|
 |4|Atmospheric|[Farmer ‐ Plants](Farmer#plants)<br>[Orchardist](Orchardist)|
 |5|Blue Skies|[Orchardist](Orchardist)|
-|6|Botany Pots|Supported MineColonies crops|
+|6|Botany Pots|[Crop Grower](Crop#grower-blocks)|
 |7|Butchercraft|[Animal Herders](Animal-Herders)<br>[Butcher](Butcher)<br>[Assistant Cook(Chef)](Assistant-Cook)|
 |8|Butcher's Delight<br>Butcher's Delight Foods|[Animal Herders](Animal-Herders)<br>[Butcher](Butcher)|
 |9|Cobblemon|[Orchardist](Orchardist)|
