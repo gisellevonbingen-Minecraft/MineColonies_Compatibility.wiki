@@ -20,7 +20,7 @@ Check out sidebar -->
 |12|Cyclic|[Orchardist](Orchardist)|
 |13|Delightful|[Farmer ‐ Plants](Farmer#plants)<br>[Animal Herders](Animal-Herders)|
 |14|ewewukek's Musket Mod|[Gunner](Gunner)|
-|15|Farmer's Delight|[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Farmer](Farmer)<br>[Orchardist](Orchardist)<br>[~~Farmer's Cook(Removed)~~](Farmer's-Cook)<br>Stonemason, Forester<br>[Animal Herders](Animal-Herders)<br>[Compost](Compost)|
+|15|Farmer's Delight|[Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight)<br>[Farmer](Farmer)<br>[Orchardist](Orchardist)<br>[~~Farmer's Cook(Removed)~~](Farmer's-Cook)<br>Stonemason, Forester<br>[Animal Herders](Animal-Herders)<br>[Compost](Compost#recipes)|
 |16|Fruitful Fun|[Orchardist](Orchardist)|
 |17|Functional Storage|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
 |18|Immersive Engineering|[Farmer ‐ Plants](Farmer#plants)<br>[Gunner](Gunner)<br>Cloche can grow MineColonies crops.<br>And compost can be used as Fertilizer.|
@@ -30,7 +30,7 @@ Check out sidebar -->
 |22|[Let's Do] Bakery|[Assistant Cook(Chef)](Assistant-Cook-‐-%5BLet's-Do%5D-Bakery)<br>[Baker](Baker-‐-%5BLet's-Do%5D-Bakery)|
 |23|[Let's Do] Candlelight|[Assistant Cook(Chef)](Assistant-Cook)|
 |24|[Let's Do] Meadow|[Assistant Cook(Chef)](Assistant-Cook)<br>[Carpenter](Carpenter-‐-%5BLet's-Do%5D-Meadow)|
-|25|[Let's Do] Vinery|[Orchardist](Orchardist)<br>[Compost](Compost)|
+|25|[Let's Do] Vinery|[Orchardist](Orchardist)<br>[Compost](Compost#recipes)|
 |26|Nether's Delight|[Farmer](Farmer#extra-recipes)<br>[Orchardist](Orchardist)|
 |27|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
 |28|Oreberries Replanted|[Orchardist](Orchardist)|
