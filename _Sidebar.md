@@ -40,8 +40,9 @@
 </ul>
 <h1>Others</h1>
 <ul>
-	<li><a href="Other Compatibility">Other Compatibilities</a></li>
-	<li><a href="Food">Food</a></li>
 	<li><a href="Compost">Compost</a></li>
+	<li><a href="Crop">Crop</a></li>
+	<li><a href="Food">Food</a></li>
+	<li><a href="Other Compatibility">Other Compatibilities</a></li>
 	<li><a href="Tinkers Construct">Tinkers Construct</a></li>
 </ul>
