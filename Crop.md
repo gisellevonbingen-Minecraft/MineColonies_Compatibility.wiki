@@ -1,6 +1,6 @@
 # Grower Blocks
 
-Plant grower blocks are can be grow MineColonies crops.
+Plant grower blocks can be grow MineColonies crops.
 
 ## Supported Mods
 
