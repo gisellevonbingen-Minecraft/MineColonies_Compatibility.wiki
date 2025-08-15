@@ -20,4 +20,5 @@ If possible same value with Bone Meal.
 |-:|-|-|
 |1|Immersive Engineering|Cloche|
 |2|Thermal Expansion|Insolator|
+
 <img width="440" height="424" alt="image" src="https://github.com/user-attachments/assets/d9d14b83-a739-41ec-80e2-8cc54e2f8e5c" />
