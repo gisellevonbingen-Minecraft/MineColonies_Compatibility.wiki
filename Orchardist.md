@@ -18,16 +18,17 @@ Harvests fruits near Hut.
 |7|Croptopia|Fruits|
 |8|Cyclic|Apple Sprouts|
 |9|Farmer's Delight|Mushroom Colonies, Rice|
-|10|Fruitful Fun|Fruits|
-|11|[Let's Do] Vinery|Apple Leaves, Cherry Leaves<br>Grapes|
-|12|Pam's HarvestCraft 2|Fruits, Log Fruits|
-|13|My Nether's Delight|Fungus Colonies|
-|14|Neapolitan|Adzukim, Mint|
-|15|Nether's Delight|Fungus Colonies, Propelpearl|
-|16|Oreberries Replanted|Oreberries|
-|17|Regions Unexplored|Apple Oak Leaves, Salmonberry|
-|18|The Aether|Blue Berry|
-|19|The Undergarden|Blisterberry, Underbean, [Droopfruit](#Vine-Fruits)|
+|10|Fruits Delight|Leave fruits, Bush fruits|
+|11|Fruitful Fun|Fruits|
+|12|[Let's Do] Vinery|Apple Leaves, Cherry Leaves<br>Grapes|
+|13|Pam's HarvestCraft 2|Fruits, Log Fruits|
+|14|My Nether's Delight|Fungus Colonies|
+|15|Neapolitan|Adzukim, Mint|
+|16|Nether's Delight|Fungus Colonies, Propelpearl|
+|17|Oreberries Replanted|Oreberries|
+|18|Regions Unexplored|Apple Oak Leaves, Salmonberry|
+|19|The Aether|Blue Berry|
+|20|The Undergarden|Blisterberry, Underbean, [Droopfruit](#Vine-Fruits)|
 
 # Notes
 
