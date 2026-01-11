@@ -33,6 +33,8 @@ Reference ['#farmersdelight:heat_sources'](https://github.com/vectorwing/Farmers
 
 ## 3. Feast Plating Recipes
 
-Feast Block will be split into each plated items.
+Feast Block will be split into each plated items.<br>
+The blocks extended from `[FeastBlock.class](https://github.com/vectorwing/FarmersDelight/blob/1.21/src/main/java/vectorwing/farmersdelight/common/block/FeastBlock.java)` is supported automatically.
+
 
 <img width="692" height="586" alt="image" src="https://github.com/user-attachments/assets/cc3427dc-545c-4118-a366-ee5cce5aabe4" />
