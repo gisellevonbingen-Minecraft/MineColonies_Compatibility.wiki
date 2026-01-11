@@ -17,7 +17,7 @@ Check out sidebar -->
 |9|Cobblemon|[Orchardist](Orchardist)|
 |10|Collector's Reap|[Orchardist](Orchardist)|
 |11|Croptopia|[Orchardist](Orchardist)|
-|12|Cultural Delights|Farmer ‐ Plants](Farmer#plants)<br>[Orchardist](Orchardist)|
+|12|Cultural Delights|[Farmer ‐ Plants](Farmer#plants)<br>[Orchardist](Orchardist)|
 |13|Cyclic|[Orchardist](Orchardist)|
 |14|Delightful|[Farmer ‐ Plants](Farmer#plants)<br>[Animal Herders](Animal-Herders)|
 |15|ewewukek's Musket Mod|[Gunner](Gunner)|
