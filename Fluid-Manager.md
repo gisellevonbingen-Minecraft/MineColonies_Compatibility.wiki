@@ -1,8 +1,9 @@
 # Overview
 
 Fluid Manager is new Job added by this mod.<br>
-Fills bucket with requested fluid and Pickup lava from near cauldron.<br>
-Can teach bucket filling recipes, and need fluid tank or liquid blocks for work.<br>
+They will pickup lava from near cauldron.<br>
+And fills `Bucket` and `Large Bottle` with requested fluid as be taught bucket filling recipes.<br>
+Need fluid tank or liquid blocks for this work.<br>
 Can hire from Courier's Hut.<br>
 
 # Teach Recipe
