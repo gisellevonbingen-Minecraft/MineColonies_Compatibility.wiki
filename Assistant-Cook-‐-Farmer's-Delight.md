@@ -6,21 +6,33 @@ In Cooking Recipe, need to place heated Cooking Pot.
 
 # Teach Recipe
 
-You can teach Cooking recipe at 'Cutting Recipes with Knife' and 'Cooking Recipes with Cooking Pot' menu.
+You can teach Cooking recipe at 'Cutting Recipes with Knife' and 'Cooking Recipes with Cooking Pot' menu.<br>
 
-![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/d67f8748-9331-4996-9746-66f888442265)
+1. Cutting Recipes<br>
+<img width="465" height="501" alt="image" src="https://github.com/user-attachments/assets/ba2f0461-cca9-41a3-be32-ae62731ac66c" />
 
-![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/7b7325f9-b4a3-4d7b-955e-d8c463b6c920)
+2. Cooking Recipes<br>
+<img width="465" height="501" alt="image" src="https://github.com/user-attachments/assets/14610f25-cd39-4dec-be49-b63b1f72e939" />
+
+3. Feast Plating Recipes<br>
+<img width="465" height="501" alt="image" src="https://github.com/user-attachments/assets/5d6dfc10-3615-4253-8502-b191815ad92c" />
 
 # Crafting
 
-Assistant Cook will start crafting after move to Cooking Pot or Cutting Board.<br>
-In Cutting Recipe, output items are follows chance as is from original Recipe.
+## 1. Cutting Recipes
 
-# Cooking Recipes
+Need to place Cutting Board in building.<br>
+The output items are follows chance as is from original Recipe.
 
-Need to place heat source under the Cooking Pot.<br>
+## 2. Cooking Recipes
+
+Need to place heat source under the Cooking Pot in building.<br>
 Reference ['#farmersdelight:heat_sources'](https://github.com/vectorwing/FarmersDelight/blob/1.20/src/generated/resources/data/farmersdelight/tags/blocks/heat_sources.json) tag please.
 
-
 ![image](https://github.com/user-attachments/assets/f863d77b-ebf0-4e08-8cd1-700cc920fabf)
+
+## 3. Feast Plating Recipes
+
+Feast Block will be split into each plated items.
+
+<img width="692" height="586" alt="image" src="https://github.com/user-attachments/assets/cc3427dc-545c-4118-a366-ee5cce5aabe4" />
