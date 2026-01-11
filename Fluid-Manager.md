@@ -8,7 +8,8 @@ Can hire from Courier's Hut.<br>
 
 # Teach Recipe
 
-You can teach Bucket Filling recipe at 'Bucket Filling Recipes' menu.
+You can teach Bucket Filling recipe at 'Bucket Filling Recipes' menu.<br>
+Supported Fluid filled bucket and MineColonies's `Large Bottles`.
 
 ![image](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/44163945/202e3b52-381f-47cd-9c7c-31d794c6b2da)
 
