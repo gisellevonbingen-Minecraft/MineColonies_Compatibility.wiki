@@ -6,12 +6,12 @@ In Cooking Recipe, need to place heated Cooking Pot.
 
 # Teach Recipe
 
-You can teach Cooking recipe at 'Cutting Recipes with Knife' and 'Cooking Recipes with Cooking Pot' menu.<br>
+You can teach crafting recipes in each menu.<br>
 
-1. Cutting Recipes<br>
+1. Cutting Recipes with Knife<br>
 <img width="465" height="501" alt="image" src="https://github.com/user-attachments/assets/ba2f0461-cca9-41a3-be32-ae62731ac66c" />
 
-2. Cooking Recipes<br>
+2. Cooking Recipes with Cooking Pot<br>
 <img width="465" height="501" alt="image" src="https://github.com/user-attachments/assets/14610f25-cd39-4dec-be49-b63b1f72e939" />
 
 3. Feast Plating Recipes<br>
