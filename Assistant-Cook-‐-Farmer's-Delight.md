@@ -1,8 +1,7 @@
 # Overview
 
-Assistant Cook(Chef) can craft items using Farmers' Delight's Cooking/Cutting recipes.<br>
-Need a 'Knife' tool and Cutting Board in building for Cutting Recipe.<br>
-In Cooking Recipe, need to place heated Cooking Pot.
+Assistant Cook(Chef) can craft items using Farmers' Delight's recipes.<br>
+
 
 # Crafting Recipes
 
@@ -11,6 +10,7 @@ You can teach crafting recipes in each menu.
 ## 1. Cutting Recipes with Knife
 
 Need to place Cutting Board in building.<br>
+And Assistant Cook(Chef) will use new tool type 'Knife'.<br>
 The output items are follows chance as is from original Recipe.
 
 <img width="465" height="501" alt="image" src="https://github.com/user-attachments/assets/ba2f0461-cca9-41a3-be32-ae62731ac66c" />
