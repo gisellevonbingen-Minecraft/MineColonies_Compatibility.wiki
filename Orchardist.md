@@ -16,19 +16,20 @@ Harvests fruits near Hut.
 |5|Cobblemon|Fruits|
 |6|Collector's Reap|Lime, Pomegranate, Portobello Mushroom|
 |7|Croptopia|Fruits|
-|8|Cyclic|Apple Sprouts|
-|9|Farmer's Delight|Mushroom Colonies, Rice|
-|10|Fruits Delight|Leave fruits, Bush fruits|
-|11|Fruitful Fun|Fruits|
-|12|[Let's Do] Vinery|Apple Leaves, Cherry Leaves<br>Grapes|
-|13|Pam's HarvestCraft 2|Fruits, Log Fruits|
-|14|My Nether's Delight|Fungus Colonies|
-|15|Neapolitan|Adzukim, Mint|
-|16|Nether's Delight|Fungus Colonies, Propelpearl|
-|17|Oreberries Replanted|Oreberries|
-|18|Regions Unexplored|Apple Oak Leaves, Salmonberry|
-|19|The Aether|Blue Berry|
-|20|The Undergarden|Blisterberry, Underbean, [Droopfruit](#Vine-Fruits)|
+|8|Cultural Delights|Avocado|
+|9|Cyclic|Apple Sprouts|
+|10|Farmer's Delight|Mushroom Colonies, Rice|
+|11|Fruits Delight|Leave fruits, Bush fruits|
+|12|Fruitful Fun|Fruits|
+|13|[Let's Do] Vinery|Apple Leaves, Cherry Leaves<br>Grapes|
+|14|Pam's HarvestCraft 2|Fruits, Log Fruits|
+|15|My Nether's Delight|Fungus Colonies|
+|16|Neapolitan|Adzukim, Mint|
+|17|Nether's Delight|Fungus Colonies, Propelpearl|
+|18|Oreberries Replanted|Oreberries|
+|19|Regions Unexplored|Apple Oak Leaves, Salmonberry|
+|20|The Aether|Blue Berry|
+|21|The Undergarden|Blisterberry, Underbean, [Droopfruit](#Vine-Fruits)|
 
 # Notes
 
