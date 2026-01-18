@@ -28,7 +28,7 @@ This feature's ultimate goal is allows citizen request to craft items to network
 # Guide - Common Network Storage
 
 `Common Network Storage` is supports universial chests and item handler blocks.<br>
-Like `Iron Chests` and 'Tom's Simple Storage Mod`, etc.<br>
+Like `Iron Chests` and `Tom's Simple Storage Mod`, etc.<br>
 This block will links Warehouse with blocks around of self.
 
 https://github.com/user-attachments/assets/6d7c7ad0-695a-40be-9e4e-d86cf1fef38e
