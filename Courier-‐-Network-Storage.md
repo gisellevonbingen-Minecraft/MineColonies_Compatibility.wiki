@@ -10,7 +10,7 @@ This feature's ultimate goal is allows citizen request to craft items to network
 
 |Number|Mod Name|Block Name|Notwork Crafting|Note|
 |-:|-|-|-|-|
-|1|Compatibility Addon for MineColonies|[Common Network Stoarge](#guide---common-network-storage)|-|Supportes chests and item handler blocks.<br>e.g.) Iron Chests, Tom's Simple Storage Mod, etc.|
+|1|Compatibility Addon for MineColonies|[Common Network Stoarge](##common-network-storage)|-|Supportes chests and item handler blocks.<br>e.g.) Iron Chests, Tom's Simple Storage Mod, etc.|
 |2|[Refined Storage](#guide---refined-storage)|Grid for Colonist|O|Done|
 |3|[Applied Energistics 2](#guide---applied-energistics-2)|ME Terminal for Colonist|-|Done|
 |4|[Simple Storage Network](#guide---simple-storage-network)|Storage Inventory for Colonist|-|Done|
@@ -64,6 +64,7 @@ Only available in warehouses built after installing or updating this mod.<br>
 Currently, Refined Storage supported only.
 
 Demo Video<br>
-https://github.com/user-attachments/assets/71a68eeb-a6e7-41a5-9322-aab8d6ea219d
+
+https://github.com/user-attachments/assets/62c01af1-c340-45c1-aad4-b07c9a1f217a
 
 
