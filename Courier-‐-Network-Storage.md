@@ -9,9 +9,9 @@ This feature's ultimate goal is allows citizen request to craft items to network
 # Supported Mods
 
 |Number|Mod Name|Block Name|Notwork Crafting|Note|
-|-:|-|-|-|-|
+|-:|-|-|:-:|-|
 |1|Compatibility Addon for MineColonies|[Common Network Stoarge](#common-network-storage)|-|Supportes chests and item handler blocks.<br>e.g.) Iron Chests, Tom's Simple Storage Mod, etc.|
-|2|[Refined Storage](#-refined-storage)|Grid for Colonist|[O](#netork-crafting)|Done|
+|2|[Refined Storage](#-refined-storage)|Grid for Colonist|[O](#network-crafting)|Done|
 |3|[Applied Energistics 2](#applied-energistics-2)|ME Terminal for Colonist|-|Done|
 |4|[Simple Storage Network](#simple-storage-network)|Storage Inventory for Colonist|-|Done|
 |5|Storage Drawers|Controller Slave for Colonist|-|Done|
