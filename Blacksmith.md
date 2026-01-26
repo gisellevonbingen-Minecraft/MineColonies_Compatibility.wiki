@@ -13,5 +13,5 @@ Blacksmith will request repairable(broken) items and repair resources.<br>
 
 Blacksmith can craft items include Gun, Ammo, Attachment and etc. on the `Gun Smith Table`.<br>
 Need place the `Gun Smith Table` in Blacksmith's building.<br>
-Crafted guns are used by [Gunner](Gunner).
+Crafted guns are used by [Gunner](Gunner).<br>
 [Link](Blacksmith-‐-Timeless-and-Classics-Zero)
