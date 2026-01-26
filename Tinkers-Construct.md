@@ -1,6 +1,6 @@
 # Repair Item
 
-Blacksmith will request repairable(broken) items and repair resources.
+Blacksmith will request repairable(broken) items and repair resources.<br>
 [Link](Blacksmith-‐-Repair-Item)
 
 # Tool Level Tweak
