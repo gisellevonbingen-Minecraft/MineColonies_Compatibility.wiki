@@ -12,6 +12,8 @@ Need `building level` >= `material's tier`.
 
 ## Repair Material
 
+
+
 You can specify repair materials in `Tinkers' Construct - Repair Materials`.<br>
 The blacksmith will request a broken tool made of that material.
 
@@ -21,6 +23,4 @@ The blacksmith will request a broken tool made of that material.
 
 ## Demo
 
-![image](https://github.com/user-attachments/assets/e25d185a-2763-48a1-9df8-4cc7ea516122)
-
-https://github.com/user-attachments/assets/c4338303-ace8-4cf6-b770-e1633c4d9ba8
+https://github.com/user-attachments/assets/6ac6977e-4aa8-4b02-8972-13b1be79682b
