@@ -20,7 +20,7 @@ Need building level >= repairing item's tier.
 You can specify repair materials in `Tinkers' Construct - Repair Materials`.<br>
 Materials that are not specified require a repair kit.
 
-<img width="452" height="460" alt="image" src="https://github.com/user-attachments/assets/dfac3d53-6897-4fb9-bdc4-874976c8ff1f" />
+<img width="452" height="460" alt="image" src="https://github.com/user-attachments/assets/3509a457-00ad-48dc-81b4-ca2e01984115" />
 
 <img width="346" height="378" alt="image" src="https://github.com/user-attachments/assets/f0792bd5-c14e-41cc-8e24-213d4eb38da1" />
 
