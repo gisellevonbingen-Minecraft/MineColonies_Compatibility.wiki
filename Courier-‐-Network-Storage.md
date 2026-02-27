@@ -58,13 +58,14 @@ https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/assets/
 
 # Network Crafting
 
-Warehouse can be request autocrafting to connected 'Network Storage'.<br>
-It is automatically available when a pattern is registered in the network storage.<br>
+Warehouse can be request item or autocrafting to connected 'Network Storage'.<br>
 Only available in warehouses built after installing or updating this mod.<br>
 
 ## Demo
 
 ### Refined Storage
+
+It is automatically available when a pattern is registered in the network storage.<br>
 
 https://github.com/user-attachments/assets/62c01af1-c340-45c1-aad4-b07c9a1f217a
 
