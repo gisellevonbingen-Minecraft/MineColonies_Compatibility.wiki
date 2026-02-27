@@ -71,4 +71,7 @@ https://github.com/user-attachments/assets/62c01af1-c340-45c1-aad4-b07c9a1f217a
 
 ### Create
 
-WIP
+* Basic
+
+https://github.com/user-attachments/assets/30ae0295-0eca-4d18-9c3b-506b46405f79
+
