@@ -62,10 +62,12 @@ Warehouse can be request autocrafting to connected 'Network Storage'.<br>
 It is automatically available when a pattern is registered in the network storage.<br>
 Only available in warehouses built after installing or updating this mod.<br>
 
-Currently, Refined Storage supported only.
+## Demo
 
-Demo Video<br>
+### Refined Storage
 
 https://github.com/user-attachments/assets/62c01af1-c340-45c1-aad4-b07c9a1f217a
 
+### Create
 
+WIP
