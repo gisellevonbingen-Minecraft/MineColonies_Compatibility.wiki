@@ -16,7 +16,8 @@ This feature's ultimate goal is allows citizen request to craft items to network
 |4|[Simple Storage Network](#simple-storage-network)|Storage Inventory for Colonist|-|Done|
 |5|Storage Drawers|Controller Slave for Colonist|-|Done|
 |6|Functional Storage|1.19.2: Controller Extension for Colonist<br>1.20.1: Controller Access Point for Colonist|-|Done|
-|7|Mekanism - QIO|-|-|Planned|
+|7|Create|Stock Keeper for Colonist|O|Done|
+|8|Mekanism - QIO|-|-|Planned|
 
 # Steps
 
