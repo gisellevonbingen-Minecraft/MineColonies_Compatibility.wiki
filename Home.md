@@ -33,7 +33,7 @@ Check out sidebar -->
 |25|[Let's Do] Candlelight|[Assistant Cook(Chef)](Assistant-Cook)|
 |26|[Let's Do] Meadow|[Assistant Cook(Chef)](Assistant-Cook)<br>[Carpenter](Carpenter-‐-%5BLet's-Do%5D-Meadow)|
 |27|[Let's Do] Vinery|[Orchardist](Orchardist)<br>[Compost](Compost#recipes)|
-|28|MrCrayfish's Gun Mod|[Gunner](Gunner)|
+|28|MrCrayfish's Gun Mod<br>MrCrayfish's Gun Mod(Unoffical)|[Gunner](Gunner)<br>[Blacksmith - Crafting](Blacksmith-‐-Crafting)|
 |29|Neapolitan|[Orchardist](Orchardist)|
 |30|Nether's Delight|[Farmer](Farmer#extra-recipes)<br>[Orchardist](Orchardist)|
 |31|Pam's HarvestCraft 2|[Orchardist](Orchardist)|
@@ -46,7 +46,7 @@ Check out sidebar -->
 |38|The Undergarden|[Orchardist](Orchardist)|
 |39|Simple Storage Network|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
 |40|Storage Drawers|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
-|41|Timeless and Classics Zero|[Gunner](Gunner)<br>[Blacksmith - Timeless and Classics Zero](Blacksmith-‐-Timeless-and-Classics-Zero)|
+|41|Timeless and Classics Zero|[Gunner](Gunner)<br>[Blacksmith - Crafting](Blacksmith-‐-Crafting)|
 |42|Tinkers Construct|[Blacksmith ‐ Repair Item](Blacksmith-‐-Repair-Item)<br>[Tinkers Construct](Tinkers-Construct)|
 |43|Tinkers' Levelling Addon|Tool will gain xp when citizen uses it.|
 |44|Thermal Series|[Farmer ‐ Plants](Farmer#plants)<br>[Crop Grower](Crop#grower-blocks)<br>[Compost Compatibility](Compost#fertilizer-compatibility)
