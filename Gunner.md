@@ -28,7 +28,8 @@ Use the options that suit your taste.
 
 |Number|Mod Name|Item|Ignore Config*|Description
 |-:|-|-|-|-|
-|1|ewewukek's Musket Mod|Flintlock Pistol<br>Musket<br>Musket with bayonet|X|Reload refore every shots<br>In Musket with bayonet, colonist can melee attack.|
+|1|ewewukek's Musket Mod|Blunderbuss<br>Flintlock Pistol<br>Musket<br>Musket with bayonet|X|Reload refore every shots<br>In Musket with bayonet, colonist can melee attack.|
 |2|Immersive Engineering|Revolver|X|Reload after every shots 8 bullets.<br>Can use all of Cartridges.<br>Supports upgrades like Bayonet, Precision Scope, etc.|
 |3|Reliquary Reincarnations|Handgun|X|Reload after every shots 8 bullets.<br>Can use all of Magagines.|
-|4|Timeless and Classics Zero|All guns|O|Gunner will reload, aim to target.<br>Items will crafted by [Blacksmith](Blacksmith-‐-Timeless-and-Classics-Zero)|
+|4|MrCrayfish's Gun|All guns|O|Gunner will reload, aim to target.<br>Items will crafted by [Blacksmith](Blacksmith-‐-Timeless-and-Classics-Zero)|
+|5|Timeless and Classics Zero|All guns|O|Gunner will reload, aim to target.<br>Items will crafted by [Blacksmith](Blacksmith-‐-Timeless-and-Classics-Zero)|
