@@ -1,6 +1,6 @@
 # Overview
 
-Blacksmith can craft items include Gun, Ammo, Attachment and etc.<br>
+Blacksmith will craft items with mod recipes.
 
 # Supported Mods
 
