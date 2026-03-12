@@ -18,18 +18,19 @@ Harvests fruits near Hut.
 |7|Croptopia|Fruits|
 |8|Cultural Delights|Avocado|
 |9|Cyclic|Apple Sprouts|
-|10|Farmer's Delight|Mushroom Colonies, Rice|
-|11|Fruits Delight|Leave fruits, Bush fruits|
-|12|Fruitful Fun|Fruits|
-|13|[Let's Do] Vinery|Apple Leaves, Cherry Leaves<br>Grapes|
-|14|Pam's HarvestCraft 2|Fruits, Log Fruits|
-|15|My Nether's Delight|Fungus Colonies|
-|16|Neapolitan|Adzukim, Mint|
-|17|Nether's Delight|Fungus Colonies, Propelpearl|
-|18|Oreberries Replanted|Oreberries|
-|19|Regions Unexplored|Apple Oak Leaves, Salmonberry|
-|20|The Aether|Blue Berry|
-|21|The Undergarden|Blisterberry, Underbean, [Droopfruit](#Vine-Fruits)|
+|10|Dynamic Trees<br>And addons|All fruits|
+|11|Farmer's Delight|Mushroom Colonies, Rice|
+|12|Fruits Delight|Leave fruits, Bush fruits|
+|13|Fruitful Fun|Fruits|
+|14|[Let's Do] Vinery|Apple Leaves, Cherry Leaves<br>Grapes|
+|15|Pam's HarvestCraft 2|Fruits, Log Fruits|
+|16|My Nether's Delight|Fungus Colonies|
+|17|Neapolitan|Adzukim, Mint|
+|18|Nether's Delight|Fungus Colonies, Propelpearl|
+|19|Oreberries Replanted|Oreberries|
+|20|Regions Unexplored|Apple Oak Leaves, Salmonberry|
+|21|The Aether|Blue Berry|
+|22|The Undergarden|Blisterberry, Underbean, [Droopfruit](#Vine-Fruits)|
 
 # Notes
 
