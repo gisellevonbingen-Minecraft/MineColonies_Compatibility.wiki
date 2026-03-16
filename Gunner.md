@@ -42,3 +42,7 @@ These mods guns ignore the `bulletMode` config and uses ammo determined by the g
 |1|Scorched Guns|All guns||
 |2|MrCrayfish's Gun|All guns||
 |3|Timeless and Classics Zero|All guns||
+
+# Ammo Crafting
+
+Some bullet items will crafted by [Blacksmith](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/wiki/Blacksmith-%E2%80%90-Timeless-and-Classics-Zero)
