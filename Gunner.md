@@ -45,4 +45,4 @@ These mods guns ignore the `bulletMode` config and uses ammo determined by the g
 
 # Ammo Crafting
 
-Some bullet items will crafted by [Blacksmith](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/wiki/Blacksmith-%E2%80%90-Timeless-and-Classics-Zero)
+Some bullet items will crafted by [Blacksmith](https://github.com/gisellevonbingen-Minecraft/MineColonies_Compatibility/wiki/Blacksmith-‐-Crafting)
