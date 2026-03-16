@@ -6,8 +6,9 @@ Blacksmith will craft items with mod recipes.
 
 |Number|Mod Name|Craftable Items|Intermediate Block|
 |-:|-|-|-|
-|1|MrCrayfish's Gun|All guns, All ammo, All attachments|Workbench
-|2|Timeless and Classics Zero|All guns, All ammo, All attachments|Gun Smith Table|
+|1|Scorched Guns|All guns|Gun Bench|
+|2|MrCrayfish's Gun|All guns, All ammo, All attachments|Workbench|
+|3|Timeless and Classics Zero|All guns, All ammo, All attachments|Gun Smith Table|
 
 # Demo
 
