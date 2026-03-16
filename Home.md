@@ -43,11 +43,12 @@ Check out sidebar -->
 |35|Refined Storage|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
 |36|Regions Unexplored|[Orchardist](Orchardist)|
 |37|Reliquary Reincarnations|[Gunner](Gunner)|
-|38|The Aether|[Orchardist](Orchardist)|
-|39|The Undergarden|[Orchardist](Orchardist)|
-|40|Simple Storage Network|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
-|41|Storage Drawers|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
-|42|Timeless and Classics Zero<br>[UNOFFICIAL] TaCZ NeoForge Port|[Gunner](Gunner)<br>[Blacksmith - Crafting](Blacksmith-‐-Crafting)|
-|43|Tinkers Construct|[Blacksmith ‐ Repair Item](Blacksmith-‐-Repair-Item)<br>[Tinkers Construct](Tinkers-Construct)|
-|44|Tinkers' Levelling Addon|Tool will gain xp when citizen uses it.|
-|45|Thermal Series|[Farmer ‐ Plants](Farmer#plants)<br>[Crop Grower](Crop#grower-blocks)<br>[Compost Compatibility](Compost#fertilizer-compatibility)
+|38|Scorched Guns|[Gunner](Gunner)<br>[Blacksmith - Crafting](Blacksmith-‐-Crafting)|
+|39|The Aether|[Orchardist](Orchardist)|
+|40|The Undergarden|[Orchardist](Orchardist)|
+|41|Simple Storage Network|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
+|42|Storage Drawers|[Courier ‐ Network Storage](Courier-‐-Network-Storage)|
+|43|Timeless and Classics Zero<br>[UNOFFICIAL] TaCZ NeoForge Port|[Gunner](Gunner)<br>[Blacksmith - Crafting](Blacksmith-‐-Crafting)|
+|44|Tinkers Construct|[Blacksmith ‐ Repair Item](Blacksmith-‐-Repair-Item)<br>[Tinkers Construct](Tinkers-Construct)|
+|45|Tinkers' Levelling Addon|Tool will gain xp when citizen uses it.|
+|46|Thermal Series|[Farmer ‐ Plants](Farmer#plants)<br>[Crop Grower](Crop#grower-blocks)<br>[Compost Compatibility](Compost#fertilizer-compatibility)
