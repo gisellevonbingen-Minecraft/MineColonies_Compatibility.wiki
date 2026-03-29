@@ -85,7 +85,7 @@ https://github.com/user-attachments/assets/dddcafd7-5b30-45c4-a40f-f3eff819b90a
 
 It is automatically available when a pattern is registered in the network storage.
 
-<img width="856" height="512" alt="image" src="https://github.com/user-attachments/assets/cf723da7-d0fd-4fc9-9c72-f778a2ebf771" />
+<img width="856" height="512" alt="image" src="https://github.com/user-attachments/assets/1a8edde5-0e6e-4fdd-b8a8-9f19ab599634" />
 
 <img width="856" height="512" alt="image" src="https://github.com/user-attachments/assets/e125e17a-4ac0-43fe-8fdf-dd443c036f8f" />
 
