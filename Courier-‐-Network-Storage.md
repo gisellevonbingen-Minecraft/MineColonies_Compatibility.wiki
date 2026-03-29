@@ -12,7 +12,7 @@ This feature's ultimate goal is allows citizen request to craft items to network
 |-:|-|-|:-:|-|
 |1|Compatibility Addon for MineColonies|[Common Network Stoarge](#common-network-storage)|-|Supportes chests and item handler blocks.<br>e.g.) Iron Chests, Tom's Simple Storage Mod, etc.|
 |2|[Refined Storage](#refined-storage)|Grid for Colonist|[O](#refined-storage-1)|Done|
-|3|[Applied Energistics 2](#applied-energistics-2)|ME Terminal for Colonist|O|Done|
+|3|[Applied Energistics 2](#applied-energistics-2)|ME Terminal for Colonist|[O](#applied-energistics-2-1|Done|
 |4|[Simple Storage Network](#simple-storage-network)|Storage Inventory for Colonist|-|Done|
 |5|Storage Drawers|Controller Slave for Colonist|-|Done|
 |6|Functional Storage|1.19.2: Controller Extension for Colonist<br>1.20.1: Controller Access Point for Colonist|-|Done|
@@ -80,4 +80,13 @@ https://github.com/user-attachments/assets/30ae0295-0eca-4d18-9c3b-506b46405f79
 * With Frogport
 
 https://github.com/user-attachments/assets/dddcafd7-5b30-45c4-a40f-f3eff819b90a
+
+## Applied Energistics 2
+
+<img width="856" height="512" alt="image" src="https://github.com/user-attachments/assets/e125e17a-4ac0-43fe-8fdf-dd443c036f8f" />
+
+<img width="856" height="512" alt="image" src="https://github.com/user-attachments/assets/8eb5f793-5dba-4970-83f9-baab6bb63145" />
+
+<img width="856" height="512" alt="image" src="https://github.com/user-attachments/assets/e0386267-d2a7-4ea2-8762-bbe1139292c6" />
+
 
