@@ -83,6 +83,8 @@ https://github.com/user-attachments/assets/dddcafd7-5b30-45c4-a40f-f3eff819b90a
 
 ## Applied Energistics 2
 
+It is automatically available when a pattern is registered in the network storage.
+
 <img width="856" height="512" alt="image" src="https://github.com/user-attachments/assets/e125e17a-4ac0-43fe-8fdf-dd443c036f8f" />
 
 <img width="856" height="512" alt="image" src="https://github.com/user-attachments/assets/8eb5f793-5dba-4970-83f9-baab6bb63145" />
