@@ -1,7 +1,7 @@
 # Overview
 
 Gunner is new Job added by this mod.<br>
-Can hire from Military huts(Guard Tower, Barracks Tower, Gatehouse).<br>
+Can hired from Military huts(Guard Tower, Barracks Tower, Gatehouse).<br>
 They uses a new tool type `Gun` and aim to target, and fire gun and reload.
 
 # Bullet Mode Config
