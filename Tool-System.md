@@ -10,15 +10,17 @@ Blacksmith can repair them. [Link](Blacksmith-‐-Repair-Item)
 |1|[Silent Gear](Tool-System-Item#silent-gear)|All tools, armors|
 |2|[Tinkers Construct](Tool-System#tinkers-construct)|All tools, armors|
 
+# Tool Level Tweak
+
+Moded tool's level be define automatically by Tool's materials.
+
+<img width="395" height="195" alt="image" src="https://github.com/user-attachments/assets/2ed0a28a-b6a8-4930-a7b3-7b5caad5ee96" />
+
+![image](https://github.com/user-attachments/assets/99b56b76-570e-4951-a8f4-436b4b49ff63)
+
 # Mods Guide
 
 ## Silent Gear
-
-### Tool Level Tweak
-
-Silent Gear's items level be define automatically by Tool's materials.
-
-<img width="395" height="195" alt="image" src="https://github.com/user-attachments/assets/2ed0a28a-b6a8-4930-a7b3-7b5caad5ee96" />
 
 ### Tool Supports
 
@@ -40,12 +42,6 @@ Silent Gear's items level be define automatically by Tool's materials.
 |Knife|Dagger|
 
 ## Tinkers Construct
-
-### Tool Level Tweak
-
-Tinkers Construct's items level be define automatically by Tool's materials.
-
-![image](https://github.com/user-attachments/assets/99b56b76-570e-4951-a8f4-436b4b49ff63)
 
 ### Tool Supports
 
