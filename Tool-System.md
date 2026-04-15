@@ -16,7 +16,7 @@ Blacksmith can repair them. [Link](Blacksmith-‐-Repair-Item)
 
 ### Tool Supports
 
-<img width="856" height="512" alt="image" src="https://github.com/user-attachments/assets/1157524b-4afb-4ee8-b8cd-46030619588f" />
+<img width="395" height="195" alt="image" src="https://github.com/user-attachments/assets/2ed0a28a-b6a8-4930-a7b3-7b5caad5ee96" />
 
 |MineColonies<br>Tool Type|Silent Gear's<br>Tool Type|
 |-|-|
