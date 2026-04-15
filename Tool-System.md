@@ -12,6 +12,27 @@ Blacksmith can repair them. [Link](Blacksmith-‐-Repair-Item)
 
 # Mods Guide
 
+## Silent Gear
+
+### Tool Supports
+
+|MineColonies<br>Tool Type|Silent Gear's<br>Tool Type|
+|-|-|
+|Axe|Axe<br>Paxel|
+|Bow|Bow<br>Sling|
+|Crossbow|Crossbow|
+|Fishing Rod|Fishing Rod|
+|Hoe|Hoe<br>Mattock|
+|Pickaxe|Pickaxe<br>Paxel<br>Hammer|
+|Shears|Shears|
+|Shield|Shield|
+|Shovel|Shovel<br>Excavator|
+|Sword|Sword<br>Katana<br>dagger|
+
+|Compatibility<br>Tool Type|Silent Gear's<br>Tool Type|
+|-|-|
+|Knife|Dagger|
+
 ## Tinkers Construct
 
 ### Tool Level Tweak
