@@ -38,7 +38,7 @@ Tinkers Construct's items level be define automatically by Tool's materials.
 
 When citizen uses tool, tool will gain xp and can level up.
 
-# Custom ToolType with Tinkers Construct
+# Custom ToolType
 
 Please see first: https://github.com/gisellevonbingen-Minecraft/MineColonies_Tweaks/wiki/Custom-ToolType
 
