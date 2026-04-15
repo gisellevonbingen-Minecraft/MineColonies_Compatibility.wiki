@@ -16,6 +16,8 @@ Blacksmith can repair them. [Link](Blacksmith-‐-Repair-Item)
 
 ### Tool Supports
 
+<img width="856" height="512" alt="image" src="https://github.com/user-attachments/assets/1157524b-4afb-4ee8-b8cd-46030619588f" />
+
 |MineColonies<br>Tool Type|Silent Gear's<br>Tool Type|
 |-|-|
 |Axe|Axe<br>Paxel|
@@ -32,8 +34,6 @@ Blacksmith can repair them. [Link](Blacksmith-‐-Repair-Item)
 |Compatibility<br>Tool Type|Silent Gear's<br>Tool Type|
 |-|-|
 |Knife|Dagger|
-
-<img width="395" height="195" alt="image" src="https://github.com/user-attachments/assets/0259af7c-69a9-4fd9-8c85-cc9cfa147fa4" />
 
 ## Tinkers Construct
 
