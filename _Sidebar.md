@@ -44,5 +44,5 @@
 	<li><a href="Crop">Crop</a></li>
 	<li><a href="Food">Food</a></li>
 	<li><a href="Other Compatibility">Other Compatibilities</a></li>
-	<li><a href="Tinkers Construct">Tinkers Construct</a></li>
+	<li><a href="Tool System">Tool System</a></li>
 </ul>
