@@ -10,15 +10,17 @@ Blacksmith can repair them. [Link](Blacksmith ‐ Repair Item)
 |1|[Silent Gear](Tool-System-Item#silent-gear)|All tools, armors|
 |2|[Tinkers Construct](Tool-System#tinkers-construct)|All tools, armors|
 
-# Tinkers Construct
+# Mods Guide
 
-# Tool Level Tweak
+## Tinkers Construct
+
+### Tool Level Tweak
 
 Tinkers Construct's items level be define automatically by Tool's materials.
 
 ![image](https://github.com/user-attachments/assets/99b56b76-570e-4951-a8f4-436b4b49ff63)
 
-# Tool Supports
+### Tool Supports
 
 |MineColonies<br>Tool Type|Tinker's<br>Tool Type|
 |-|-|
@@ -32,7 +34,7 @@ Tinkers Construct's items level be define automatically by Tool's materials.
 |Shovel|Pickadze<br>Excavator|
 |Sword|Sword<br>Cleaver<br>Dagger|
 
-# Tinkers' Levelling Addon Supported
+### Tinkers' Levelling Addon Supported
 
 When citizen uses tool, tool will gain xp and can level up.
 
