@@ -26,7 +26,7 @@ This feature's ultimate goal is allows citizen request to craft items to network
 3. Click 'Refresh' button.
 4. Is is success if showing placed block at list.
 
-# Guide
+# Mods Guide
 
 ## Common Network Storage
 
