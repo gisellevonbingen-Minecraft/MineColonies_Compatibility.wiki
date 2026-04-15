@@ -1,7 +1,7 @@
 # Overview
 
 Integrates tool systems with individual systems.<br>
-Blacksmith can repair them. [Link](Blacksmith ‐ Repair Item)
+Blacksmith can repair them. [Link](Blacksmith-‐-Repair-Item)
 
 # Supported Mods
 
