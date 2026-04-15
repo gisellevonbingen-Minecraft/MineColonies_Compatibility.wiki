@@ -10,7 +10,7 @@ The building's level should be equals or greater than material's tier.
 |1|[Silent Gear](Blacksmith-‐-Repair-Item#silent-gear)|All tools, armors|
 |2|[Tinkers Construct](Blacksmith-‐-Repair-Item#tinkers-construct)|All tools, armors|
 
-# Guide
+# Mods Guide
 
 ## Silent Gear
 
