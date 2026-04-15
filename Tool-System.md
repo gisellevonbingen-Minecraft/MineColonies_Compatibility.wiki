@@ -14,9 +14,13 @@ Blacksmith can repair them. [Link](Blacksmith-‐-Repair-Item)
 
 ## Silent Gear
 
-### Tool Supports
+### Tool Level Tweak
+
+Silent Gear's items level be define automatically by Tool's materials.
 
 <img width="395" height="195" alt="image" src="https://github.com/user-attachments/assets/2ed0a28a-b6a8-4930-a7b3-7b5caad5ee96" />
+
+### Tool Supports
 
 |MineColonies<br>Tool Type|Silent Gear's<br>Tool Type|
 |-|-|
