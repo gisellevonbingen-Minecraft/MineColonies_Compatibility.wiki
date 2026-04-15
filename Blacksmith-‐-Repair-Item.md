@@ -10,13 +10,15 @@ The building's level should be equals or greater than material's tier.
 |1|[Silent Gear](Blacksmith-‐-Repair-Item#silent-gear)|All tools, armors|
 |2|[Tinkers Construct](Blacksmith-‐-Repair-Item#tinkers-construct)|All tools, armors|
 
-# Silent Gear
+# Guide
+
+## Silent Gear
 
 You can specify repair materials in `Silent - Repair Materials`.<br>
 The blacksmith will request a broken tool made of that material.<br>
 And require the `Repair Kit` in the `Repair Kit Inventory`.
 
-# Tinkers Construct
+## Tinkers Construct
 
 You can specify repair materials in `Tinkers' Construct - Repair Materials`.<br>
 The blacksmith will request a broken tool made of that material.
