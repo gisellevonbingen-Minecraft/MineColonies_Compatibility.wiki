@@ -1,7 +1,16 @@
-# Repair Item
+# Overview
 
-Blacksmith will request repairable(broken) items and repair resources.<br>
-[Link](Blacksmith-‐-Repair-Item)
+Integrates tool systems with individual systems.<br>
+Blacksmith can repair them. [Link](Blacksmith ‐ Repair Item)
+
+# Supported Mods
+
+|Number|Mod Name|Items|
+|-:|-|-| 
+|1|[Silent Gear](Tool-System-Item#silent-gear)|All tools, armors|
+|2|[Tinkers Construct](Tool-System#tinkers-construct)|All tools, armors|
+
+# Tinkers Construct
 
 # Tool Level Tweak
 
