@@ -14,7 +14,7 @@ Blacksmith can repair them. [Link](Blacksmith-‐-Repair-Item)
 
 Moded tool's level be define automatically by Tool's materials.
 
-![image](ttps://github.com/user-attachments/assets/2ed0a28a-b6a8-4930-a7b3-7b5caad5ee96)
+![image](https://github.com/user-attachments/assets/2ed0a28a-b6a8-4930-a7b3-7b5caad5ee96)
 
 ![image](https://github.com/user-attachments/assets/833ab360-184c-48f0-8f11-598d3f00d641)
 
