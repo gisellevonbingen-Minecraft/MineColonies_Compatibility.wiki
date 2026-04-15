@@ -33,6 +33,8 @@ Blacksmith can repair them. [Link](Blacksmith-‐-Repair-Item)
 |-|-|
 |Knife|Dagger|
 
+<img width="395" height="195" alt="image" src="https://github.com/user-attachments/assets/0259af7c-69a9-4fd9-8c85-cc9cfa147fa4" />
+
 ## Tinkers Construct
 
 ### Tool Level Tweak
