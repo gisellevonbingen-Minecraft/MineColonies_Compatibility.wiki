@@ -1,6 +1,6 @@
 # REMOVED
 
-Please re-hire as Marksman for use crossbow.
+Please re-hire as Marksman to use crossbow.
 
 # Overview
 
