@@ -1,9 +1,8 @@
-# Overview
+# REMOVE
 
-Removed.<br>
 [Assistant Cook(Chef)](Assistant-Cook-‐-Farmer's-Delight) can craft items using Farmers' Delight's Cooking/Cutting recipes.<br>
 
-# Overview (Before)
+# Overview
 
 Farmer's Cook is new Job added by this mod.<br>
 Cooks using Farmer's Delight mod's Cooking Pot and hands out food to colonists<br>
