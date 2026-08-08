@@ -1,3 +1,7 @@
+# REMOVED
+
+Please re-hire as Marksman for use crossbow.
+
 # Overview
 
 Archer can be use Crossbow.<br>
