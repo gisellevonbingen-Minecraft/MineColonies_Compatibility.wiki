@@ -15,11 +15,6 @@
 
 <h1>Tweak Jobs</h1>
 <ul>
-<li><a href="Guard">Guard</a></li>
-<ul>
-	<li><a href="Archer-‐-Crossbow">Archer ‐ Crossbow</a></li>
-	<li><a href="Knight-‐-Axe">Knight ‐ Axe</a></li>
-</ul>
 <li><a href="Blacksmith">Blacksmith</a></li>
 <ul>
 	<li><a href="Blacksmith-‐-Smithing">Smithing</a></li>
