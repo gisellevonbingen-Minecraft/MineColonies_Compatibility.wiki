@@ -1,3 +1,7 @@
+# REMOVED
+
+Please re-hire as Huscarl to use axe.
+
 # Overview
 
 Knight can be use Axe-like items.<br>
