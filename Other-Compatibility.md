@@ -12,3 +12,4 @@ Also improve convenient JEI transfer button.
 # Just Enough Items (JEI)
 
 Added 'Research' category in JEI.
+Click JEI 's key over item icon in minecolonies UI to show item's recipes/usages.
